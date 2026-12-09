@@ -10,6 +10,7 @@ final class PerfProbeTests: XCTestCase {
         PerfReport.shared = PerfReport(app: "ThreadingLab (iOS)")
         PerfReport.shared.residentMBStart = ProcessFacts.residentMB()
         PerfReport.shared.threadsStart = ProcessFacts.threadCount()
+        announceStart()
     }
 
     /// Waits until the output label changed and then stayed the same for `quiet` seconds.
@@ -61,6 +62,8 @@ final class PerfProbeTests: XCTestCase {
             _ = engine.parallel()
         }
     }
+
+    func test8_toolSelfCheck() { runToolSelfCheck() }
 
     func test9_leaksInspection() {
         PerfReport.shared.residentMBEnd = ProcessFacts.residentMB()

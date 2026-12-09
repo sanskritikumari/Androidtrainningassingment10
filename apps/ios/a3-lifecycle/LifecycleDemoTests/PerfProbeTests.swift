@@ -11,6 +11,7 @@ final class PerfProbeTests: XCTestCase {
         PerfReport.shared = PerfReport(app: "LifecycleDemo (iOS)")
         PerfReport.shared.residentMBStart = ProcessFacts.residentMB()
         PerfReport.shared.threadsStart = ProcessFacts.threadCount()
+        announceStart()
     }
 
     func test1_navigationCyclesUnderTheHangWatchdog() {
@@ -69,6 +70,8 @@ final class PerfProbeTests: XCTestCase {
             for i in 0..<2_000 { LifecycleLog.shared.log(.job, "Perf", "event \(i)") }   // logging cost incl. file append
         }
     }
+
+    func test8_toolSelfCheck() { runToolSelfCheck() }
 
     func test9_leaksInspection() {
         PerfReport.shared.residentMBEnd = ProcessFacts.residentMB()

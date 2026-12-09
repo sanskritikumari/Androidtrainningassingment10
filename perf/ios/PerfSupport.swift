@@ -63,6 +63,7 @@ final class PerfReport: Codable {
     var residentMBEnd: Double = 0
     var threadsStart: Int = 0
     var threadsEnd: Int = 0
+    var selfCheck = false
     init(app: String) { self.app = app }
 
     static var shared: PerfReport!
@@ -167,5 +168,39 @@ extension XCTestCase {
         print("PERF_LEAKS requested for pid \(ProcessInfo.processInfo.processIdentifier)")
         let ok = spin(timeout: 240) { FileManager.default.fileExists(atPath: done.path) }
         print("PERF_LEAKS host inspection \(ok ? "finished" : "timed out")")
+    }
+}
+
+// MARK: - Tool self-check (positive controls)
+
+/// Leaked ON PURPOSE: the closure captures `self` strongly, so this object can never be freed.
+final class PerfDeliberateCycle {
+    var closure: (() -> Void)?
+    let payload = [UInt8](repeating: 1, count: 4096)
+    init() { closure = { _ = self.payload } }
+}
+
+/// Raced ON PURPOSE: two threads write `value` without synchronization (Thread Sanitizer must report it).
+final class PerfDeliberateRace { var value = 0 }
+
+extension XCTestCase {
+    /// Proves that every tool is active in this app: a hang the watchdog must see, an object the
+    /// deallocation check and `leaks` must report, and a data race Thread Sanitizer must report.
+    /// Everything here is labelled "self-check" in the report and never counted against the app.
+    func runToolSelfCheck() {
+        PerfReport.shared.selfCheck = true
+        measureStep("self-check: 300 ms sleep on the main thread") { Thread.sleep(forTimeInterval: 0.3) }
+        checkDeallocation("self-check: deliberate retain cycle", make: { PerfDeliberateCycle() })
+        let box = PerfDeliberateRace()
+        DispatchQueue.concurrentPerform(iterations: 2) { _ in for _ in 0..<1000 { box.value += 1 } }
+        print("PERF_SELFCHECK race value \(box.value)")
+    }
+
+    /// Tells the host this process is up, so Instruments can attach to it while the probe runs.
+    static func announceStart() {
+        guard let dir = ProcessInfo.processInfo.environment["PERF_DIR"] else { return }
+        try? "\(ProcessInfo.processInfo.processIdentifier)".write(
+            to: URL(fileURLWithPath: dir).appendingPathComponent("started"), atomically: true, encoding: .utf8)
+        Thread.sleep(forTimeInterval: 8)            // give xctrace time to attach before the first step
     }
 }

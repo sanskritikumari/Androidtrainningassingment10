@@ -115,15 +115,19 @@ class PerfRunListener : RunListener() {
     // ------------------------------------------------------------------ StrictMode violations
     private fun record(policy: String, v: Violation) {
         val frames = v.stackTrace
-        val appFrame = frames.firstOrNull { it.className.startsWith(codePrefix) && !it.className.contains(".test") && !it.className.endsWith("Test") }
-        val testFrame = frames.firstOrNull { it.className.startsWith(codePrefix) }
+        fun isTestClass(c: String) = c.startsWith("perf.") || c.substringAfterLast('.').substringBefore('$').endsWith("Test")
+        val testFrame = frames.firstOrNull { isTestClass(it.className) }
+        val infraFrame = frames.firstOrNull { it.className.startsWith("androidx.test.") }
+        val appFrame = frames.firstOrNull { it.className.startsWith(codePrefix) && !isTestClass(it.className) }
         violations += JSONObject()
             .put("policy", policy)
             .put("type", v.javaClass.simpleName)
             .put("test", currentTest)
             .put("source", when {
+                testFrame != null && (appFrame == null || frames.indexOf(testFrame) < frames.indexOf(appFrame)) ->
+                    "test code: ${testFrame.className.substringAfterLast('.')}.${testFrame.methodName}"
                 appFrame != null -> "app: ${appFrame.className.removePrefix("$codePrefix.")}.${appFrame.methodName}:${appFrame.lineNumber}"
-                testFrame != null -> "test code: ${testFrame.className.substringAfterLast('.')}.${testFrame.methodName}"
+                infraFrame != null -> "test infrastructure: ${infraFrame.className.substringAfterLast('.')}.${infraFrame.methodName}"
                 else -> "framework/library: " + (frames.firstOrNull { !it.className.startsWith("android.") && !it.className.startsWith("java.") && !it.className.startsWith("libcore.") && !it.className.startsWith("dalvik.") && !it.className.startsWith("com.android.") }?.let { "${it.className}.${it.methodName}" } ?: frames.getOrNull(0)?.toString() ?: "?")
             })
             .put("message", (v.message ?: "").take(160))
@@ -202,6 +206,9 @@ class MainLooperMonitor(private val testName: () -> String) : Printer {
     private var what = ""
     private var count = 0L
     private var totalBusy = 0L
+    private var espressoCount = 0L
+    private var espressoMax = 0L
+    private var espressoOver700 = 0
     private val buckets = linkedMapOf("over16ms" to 0, "over100ms" to 0, "over250ms" to 0, "over700ms" to 0, "over5s" to 0)
     private val longest = mutableListOf<Triple<Long, String, String>>()   // ms, test, message
     private val perTestMax = linkedMapOf<String, Long>()
@@ -210,6 +217,11 @@ class MainLooperMonitor(private val testName: () -> String) : Printer {
         if (x.startsWith(">>>>>")) { start = SystemClock.uptimeMillis(); what = x }
         else if (x.startsWith("<<<<<") && start > 0) {
             val ms = SystemClock.uptimeMillis() - start
+            if (what.contains("androidx.test.espresso")) {          // Espresso action incl. its nested idling loop
+                espressoCount++; if (ms > espressoMax) espressoMax = ms
+                if (ms > 700) espressoOver700++
+                start = 0; return
+            }
             count++; totalBusy += ms
             if (ms > 16) buckets["over16ms"] = buckets["over16ms"]!! + 1
             if (ms > 100) buckets["over100ms"] = buckets["over100ms"]!! + 1
@@ -240,4 +252,5 @@ class MainLooperMonitor(private val testName: () -> String) : Printer {
         .put("buckets", JSONObject(buckets as Map<*, *>))
         .put("longest", JSONArray(longest.map { JSONObject().put("ms", it.first).put("test", it.second).put("message", it.third) }))
         .put("maxPerTest", JSONObject(perTestMax as Map<*, *>))
+        .put("espresso", JSONObject().put("messages", espressoCount).put("maxMs", espressoMax).put("over700ms", espressoOver700))
 }

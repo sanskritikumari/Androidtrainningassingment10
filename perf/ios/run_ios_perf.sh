@@ -21,11 +21,8 @@ kill $WATCHER 2>/dev/null || true
 grep -E "PERF_|measured \[|Test Case .*(passed|failed)|error:" "$OUT/probe.log" | head -80
 echo "::endgroup::"
 
-echo "::group::2. Instruments (xctrace) Time Profiler: 12 s from launch"
-APP_PATH="$DD/Build/Products/Debug-iphonesimulator/$SCHEME.app"
-xcrun simctl install "$SIM_UDID" "$APP_PATH" || true
-xcrun xctrace record --template "Time Profiler" --device "$SIM_UDID" --time-limit 12s \
-  --output "$OUT/timeprofile.trace" --launch -- "$APP_PATH" > "$OUT/xctrace.log" 2>&1 || echo "xctrace record failed" >> "$OUT/xctrace.log"
+echo "::group::2. Instruments Time Profiler (attached to the app during the probe): export"
+cat "$OUT/xctrace.log" 2>/dev/null | tail -5
 if [ -d "$OUT/timeprofile.trace" ]; then
   xcrun xctrace export --input "$OUT/timeprofile.trace" --toc > "$OUT/timeprofile-toc.xml" 2>>"$OUT/xctrace.log" || true
   xcrun xctrace export --input "$OUT/timeprofile.trace" \
@@ -33,7 +30,7 @@ if [ -d "$OUT/timeprofile.trace" ]; then
   xcrun xctrace export --input "$OUT/timeprofile.trace" \
     --xpath '/trace-toc/run[@number="1"]/data/table[@schema="potential-hangs"]' > "$OUT/hangs.xml" 2>>"$OUT/xctrace.log" || true
 fi
-tail -5 "$OUT/xctrace.log"; ls -la "$OUT"
+ls -la "$OUT"
 echo "::endgroup::"
 
 echo "::group::3. Thread Sanitizer + Main Thread Checker over ALL unit tests"

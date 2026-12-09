@@ -10,6 +10,7 @@ final class PerfProbeTests: XCTestCase {
         PerfReport.shared = PerfReport(app: "NetworkLayer (iOS)")
         PerfReport.shared.residentMBStart = ProcessFacts.residentMB()
         PerfReport.shared.threadsStart = ProcessFacts.threadCount()
+        announceStart()
     }
 
     func test1_everyRequestUnderTheHangWatchdog() {
@@ -49,6 +50,8 @@ final class PerfProbeTests: XCTestCase {
             wait(for: [done], timeout: 30)
         }
     }
+
+    func test8_toolSelfCheck() { runToolSelfCheck() }
 
     func test9_leaksInspection() {
         PerfReport.shared.residentMBEnd = ProcessFacts.residentMB()

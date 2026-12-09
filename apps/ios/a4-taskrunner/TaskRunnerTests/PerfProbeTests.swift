@@ -11,6 +11,7 @@ final class PerfProbeTests: XCTestCase {
         PerfReport.shared = PerfReport(app: "TaskRunner (iOS)")
         PerfReport.shared.residentMBStart = ProcessFacts.residentMB()
         PerfReport.shared.threadsStart = ProcessFacts.threadCount()
+        announceStart()
     }
 
     func test1_everyModeUnderTheHangWatchdog() {
@@ -47,6 +48,8 @@ final class PerfProbeTests: XCTestCase {
             wait(for: [done], timeout: 10)
         }
     }
+
+    func test8_toolSelfCheck() { runToolSelfCheck() }
 
     func test9_leaksInspection() {
         PerfReport.shared.residentMBEnd = ProcessFacts.residentMB()
