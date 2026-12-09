@@ -1,0 +1,122 @@
+{
+  "summary": {
+    "label": "4 \u00b7 Sync vs async (iOS)",
+    "probe_tests": 6,
+    "probe_failed": 0,
+    "steps": 8,
+    "hang_steps": 1,
+    "worst_hang_ms": 3617,
+    "worst_hang_step": "SYNC_MAIN",
+    "not_freed": [],
+    "dealloc_checks": 2,
+    "leaks": 0,
+    "leaked_bytes": 0,
+    "leaks_total_reported": 2,
+    "cycles": 0,
+    "self_check": {
+      "hang watchdog": true,
+      "deallocation check": true,
+      "leaks": true,
+      "thread sanitizer": true
+    },
+    "instruments_hangs": 3,
+    "footprint": "42.1M",
+    "races": 1,
+    "race_warnings": 2,
+    "self_races": 1,
+    "mtc": 0,
+    "tsan_tests": 1,
+    "launch_s": 1.071,
+    "rss_start": 169.09375,
+    "rss_end": 165.328125,
+    "threads_start": 8,
+    "threads_end": 9
+  },
+  "timeprofile": {
+    "samples": 2406,
+    "threads": [
+      [
+        "Main Thread",
+        1204
+      ],
+      [
+        "TaskRunner",
+        1168
+      ],
+      [
+        "perf-watchdog",
+        34
+      ]
+    ],
+    "main_top": [
+      [
+        "__thread_stack_pcs",
+        92
+      ],
+      [
+        "uniquing_table_stack_retain_internal",
+        90
+      ],
+      [
+        "objc_msgSend",
+        52
+      ],
+      [
+        "kevent_qos",
+        35
+      ],
+      [
+        "mach_msg2_trap",
+        28
+      ],
+      [
+        "pthread_stack_frame_decode_np",
+        26
+      ]
+    ]
+  },
+  "metrics": [
+    [
+      "test3_xctestMetrics",
+      "Memory Physical, kB",
+      10.923,
+      187.083
+    ],
+    [
+      "test3_xctestMetrics",
+      "CPU Cycles, kC",
+      0.0,
+      0.0
+    ],
+    [
+      "test3_xctestMetrics",
+      "Clock Monotonic Time, s",
+      1.193,
+      0.439
+    ],
+    [
+      "test3_xctestMetrics",
+      "CPU Time, s",
+      0.025,
+      49.396
+    ],
+    [
+      "test3_xctestMetrics",
+      "CPU Instructions Retired, kI",
+      0.0,
+      0.0
+    ],
+    [
+      "test3_xctestMetrics",
+      "Memory Peak Physical, kB",
+      42878.699,
+      0.018
+    ],
+    [
+      "testLaunchPerformance",
+      "Duration (AppLaunch), s",
+      1.071,
+      3.109
+    ]
+  ]
+}

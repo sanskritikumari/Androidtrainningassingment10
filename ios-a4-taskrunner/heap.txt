@@ -1,0 +1,1380 @@
+Process:         TaskRunner [5856]
+Path:            /Users/runner/Library/Developer/CoreSimulator/Devices/7A2652BF-7906-405B-8874-BDCBE0DAEEE8/data/Containers/Bundle/Application/34E526E2-BE39-428B-A722-66E9897D448F/TaskRunner.app/TaskRunner
+Load Address:    0x102070000
+Identifier:      com.example.TaskRunner
+Version:         1.0 (1)
+Code Type:       ARM64
+Platform:        iOS Simulator
+Parent Process:  launchd_sim [2428]
+Target Type:     corpse
+
+Date/Time:       2026-12-09 13:00:04.390 +0000
+Launch Time:     2026-12-09 12:59:12.013 +0000
+OS Version:      macOS 15.8.2 (24H232)
+Report Version:  7
+Analysis Tool:   /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/bin/heap
+Analysis Tool Version:  iOS Simulator 26.2 (23C54)
+
+Physical footprint:         42.1M
+Physical footprint (peak):  49.4M
+Idle exit:                  untracked
+----
+
+Process 5856: 5 zones
+
+All zones: 65542 nodes malloced - Sizes: 528KB[1] 128KB[2] 32KB[1] 27KB[2] 18KB[1] 17KB[1] 16.5KB[17] 14KB[1] 13KB[1] 12.5KB[1] 12KB[2] 11KB[1] 10.5KB[7] 10KB[6] 9.5KB[6] 9KB[2] 8.5KB[23] 7.5KB[2] 6.5KB[1] 5.5KB[1] 5KB[4] 4.5KB[50] 4KB[11] 3.5KB[7] 3KB[89] 2.5KB[106] 2KB[104] 1.5KB[213] 1KB[17] 1008[23] 992[6] 976[27] 944[31] 928[10] 912[20] 896[18] 880[40] 848[44] 832[42] 816[26] 800[111] 784[45] 768[12] 752[28] 736[24] 720[10] 704[33] 688[47] 672[463] 656[49] 640[22] 624[27] 608[24] 592[19] 576[16] 560[79] 544[65] 528[167] 512[53] 496[77] 480[107] 464[140] 448[107] 432[77] 416[196] 400[41] 384[60] 368[40] 352[29] 336[61] 320[101] 304[140] 288[99] 272[448] 256[1200] 240[1614] 224[855] 208[4905] 192[247] 176[180] 160[336] 144[1824] 128[1111] 112[1509] 96[1603] 80[7980] 64[14170] 48[18412] 32[5236] 16[376] 
+
+Found:  1872 ObjC classes  315 Swift classes  48 C++ classes  135 CFTypes
+Derived 352 type names for non-objects from allocation backtraces
+
+-----------------------------------------------------------------------
+All zones: 65542 nodes (10247904 bytes)
+
+   COUNT      BYTES       AVG   CLASS_NAME                                        TYPE    BINARY
+   =====      =====       ===   ==========                                        ====    ======
+    6289    1460544     232.2   CFString (Storage)                                C       CoreFoundation
+   21048    1430816      68.0   CFString                                          ObjC    CoreFoundation
+    1557     749920     481.6   NSMutableDictionary (Storage)                     C       CoreFoundation
+    1828     580928     317.8   Class.methodCache._buckets (bucket_t)             C       libobjc.A.dylib
+       1     540672  540672.0   malloc in method_t::setImp(void (*)())            C++     libobjc.A.dylib
+     597     422896     708.4   malloc in TExtendedMachOHeader<SizeAndEndianness<Pointer64, LittleEndian>>::extract_segments_and_sections(std::vector<CSCppSegmentRange>*, std::vector<CSCppSectionRange>*) const  C++     CoreSymbolication
+     330     252560     765.3   calloc in CGGlyphBitmapCreate                     C       CoreGraphics
+    4212     197952      47.0   Class.data (class_rw_t)                           C       libobjc.A.dylib
+      64     196608    3072.0   calloc in weak_resize(weak_table_t*, unsigned long)  C       libobjc.A.dylib
+     156     180192    1155.1   malloc in CG::Path::reserve_space(unsigned long, unsigned long)  C++     CoreGraphics
+     578     150000     259.5   malloc in OTL::GPOS::ApplyPairPosAccelerated(OTL::Lookup const&, unsigned int, TGlyphIterator&) const  C++     CoreText
+    1819     145520      80.0   calloc in _dispatch_source_set_handler            C       libdispatch.dylib
+     597     143280     240.0   std::__shared_ptr_emplace<CSCppSymbolOwner>       C++     CoreSymbolication
+    1717     137360      80.0   malloc in CSCppSymbolOwnerTimeline::_insertAddressRangeForSymbolOwner(TRange<Pointer64>, std::shared_ptr<CSCppSymbolOwner>)  C++     CoreSymbolication
+     597     136784     229.1   malloc in CSCppSymbolOwner::CSCppSymbolOwner(UUID const*, unsigned int, unsigned long long, unsigned long long, unsigned int, CSCppArchitecture, char const*)  C++     CoreSymbolication
+       9     118560   13173.3   CFData (Bytes Storage)                            C       CoreFoundation
+    1819     116416      64.0   NSMutableArray                                    ObjC    CoreFoundation
+     431     103440     240.0   CFBundle                                          CFType  CoreFoundation
+       6     101376   16896.0   Swift Metadata                                    C       libswiftCore.dylib
+     894      93680     104.8   NSURL                                             ObjC    CoreFoundation
+      35      89600    2560.0   calloc in CGGlyphBuilderLockBitmaps               C       CoreGraphics
+     597      84944     142.3   malloc in std::vector<CSCppSegmentRange>::reserve(unsigned long)  C++     CoreSymbolication
+    1679      80592      48.0   NSMutableDictionary                               ObjC    CoreFoundation
+     292      72864     249.5   non-object from libicucore.A.dylib                C       libicucore.A.dylib
+    1723      72192      41.9   NSMutableArray (Storage)                          C       CoreFoundation
+     114      68816     603.6   NSDictionary                                      ObjC    CoreFoundation
+      26      66560    2560.0   _NSCallStackArray._frames (malloc[])              C       Foundation
+     124      62848     506.8   malloc in icu::DateFormatSymbols::assignArray(icu::UnicodeString*&, int&, icu::UnicodeString const*, int)  C++     libicucore.A.dylib
+     137      55280     403.5   malloc in TBaseFont::NthLookup<OTL::GSUB>(OTL::GSUB const&, unsigned int) const  C++     CoreText
+       6      52224    8704.0   malloc in OTL::Lookup::PopulateIgnoreSet(OTL::GDEF const&)  C++     CoreText
+     539      51808      96.1   non-object in zone QuartzCore_0x102904000                 <unknown>
+     437      48688     111.4   CFArray                                           ObjC    CoreFoundation
+      14      48256    3446.9   non-object in zone MallocHelperZone_0x1021a4000           <unknown>
+     186      45680     245.6   malloc in objc_setAssociatedObject                C       libobjc.A.dylib
+     445      35600      80.0   calloc in dispatch_async                          C       libdispatch.dylib
+      28      35456    1266.3   malloc in -[NSISEngine init]                      C       CoreAutoLayout
+     432      32512      75.3   malloc in _CFArrayReplaceValues                   C       CoreFoundation
+     125      31552     252.4   NSMapTable (Value Storage)                        C       Foundation
+       5      29056    5811.2   calloc in _RegisterFilePropertyProvider           C       CoreServicesInternal
+     119      27744     233.1   NSMapTable (Key Storage)                          C       Foundation
+       6      27648    4608.0   @autoreleasepool content                          C       libobjc.A.dylib
+     169      27040     160.0   CGPath                                            CFType  CoreGraphics
+      47      26320     560.0   NSInvocation._retdata (malloc)                    C       CoreFoundation
+     260      25440      97.8   non-object from libsystem_notify.dylib            C       libsystem_notify.dylib
+     406      24160      59.5   __NSMallocBlock__                                 ObjC    libsystem_blocks.dylib
+     157      22608     144.0   malloc in _vasprintf                              C       libsystem_c.dylib
+     220      22128     100.6   Swift.StringStorage                               Swift   libswiftCore.dylib
+      47      21904     466.0   CFDictionary (Value Storage)                      C       CoreFoundation
+      90      20160     224.0   UIKeyCommand                                      ObjC    UIKitCore
+      57      19952     350.0   CFData                                            ObjC    CoreFoundation
+     597      19520      32.7   malloc in utility_basename(char const*)           C       CoreSymbolication
+     244      19520      80.0   calloc in _dispatch_async_f_slow                  C       libdispatch.dylib
+     151      19328     128.0   BSObjCValue                                       ObjC    BaseBoard
+     173      19168     110.8   calloc in cache_t::insert(objc_selector*, void (*)(), objc_object*)  C++     libobjc.A.dylib
+     133      19152     144.0   NSMapTable                                        ObjC    Foundation
+      11      18848    1713.5   malloc in _engineVar_addForVariableIfNeeded       C       CoreAutoLayout
+      30      18736     624.5   CFDictionary (Key Storage)                        C       CoreFoundation
+       9      18432    2048.0   malloc in TFont::InitASCIIDataCache() const       C++     CoreText
+       4      18432    4608.0   malloc in icu::DecimalFormat::DecimalFormat(icu::DecimalFormat const&)  C++     libicucore.A.dylib
+       1      18432   18432.0   calloc in tzsetwall_basic                         C       libsystem_c.dylib
+     125      17568     140.5   NSPathStore2                                      ObjC    Foundation
+       1      16896   16896.0   malloc in CSCppSymbolOwnerTimeline::add_symbol_owner(std::shared_ptr<CSCppSymbolOwner>)  C++     CoreSymbolication
+       1      16896   16896.0   malloc in swift::MetadataAllocator::Allocate(unsigned long, unsigned long)  C++     libswiftCore.dylib
+      63      16656     264.4   calloc in expression_ensure_capacity              C       CoreAutoLayout
+      52      16640     320.0   UITraitCollection                                 ObjC    UIKitCore
+      86      16512     192.0   UIMenu                                            ObjC    UIKitCore
+       2      16384    8192.0   malloc in _CFXNotificationRegistrarAddObserver    C       CoreFoundation
+       2      16384    8192.0   malloc in icu::UnicodeString::allocate(int)       C++     libicucore.A.dylib
+     203      16240      80.0   malloc in -[_UITraitChangeRegistry recordTraitUsage:forTraitEnvironment:insideMethod:withInvalidationAction:]  C       UIKitCore
+     167      16032      96.0   _TIPreference                                     ObjC    TextInput
+     281      15488      55.1   malloc in CSCppNamedRange::unique_macho_string(char const*, char const*, unsigned long)  C++     CoreSymbolication
+      52      15440     296.9   calloc in __CFBasicHashRehash                     C       CoreFoundation
+       5      15360    3072.0   icu::DecimalFormatSymbols                         C++     libicucore.A.dylib
+      21      15344     730.7   malloc in __CFCreateCompactBitmap                 C       CoreFoundation
+     210      14832      70.6   calloc in parseFrameArgumentInfo                  C       CoreFoundation
+       1      14336   14336.0   calloc in std::vector<SWTSectionBounds<SWTTypeMetadataRecord>, SWTHeapAllocator<SWTSectionBounds<SWTTypeMetadataRecord>>>::reserve(unsigned long)  C++     Testing
+     148      14208      96.0   NSLayoutConstraint                                ObjC    CoreAutoLayout
+       3      12288    4096.0   calloc in ConversionManager::AddInvMatrixConv(CMMXYZTag* (&) [3], CMMRGBCurves&, bool, CMMConversionType, ColorSyncLuminanceInfo*, __CFDictionary const*)  C++     ColorSync
+       3      12288    4096.0   calloc in ConversionManager::AddMatrixConv(CMMXYZTag* (&) [3], CMMRGBCurves&, bool, CMMConversionType, ColorSyncLuminanceInfo*, __CFDictionary const*)  C++     ColorSync
+      73      12176     166.8   calloc in OTL::CoverageBitmap::Reset(unsigned short, unsigned short)  C++     CoreText
+     131      11760      89.8   Class.data.methods.lists (method_list_t)          C       libobjc.A.dylib
+      14      11648     832.0   UILabel                                           ObjC    UIKitCore
+     143      11440      80.0   NSISRestrictedToZeroMarkerVariable                ObjC    CoreAutoLayout
+     144      10992      76.3   xpc_dictionary_t (Storage)                        C       libxpc.dylib
+     336      10752      32.0   malloc in CGGlyphBuilderLockBitmaps               C       CoreGraphics
+       1      10752   10752.0   malloc in __UILogGetCategoryImpl                  C       UIKitCore
+      72      10368     144.0   malloc in NSISSparseVectorCreateCopy              C       CoreAutoLayout
+       5      10240    2048.0   malloc in -[NSISEngine tryToAddConstraintWithMarker:expression:mutuallyExclusiveConstraints:]  C       CoreAutoLayout
+      12       9792     816.0   TTenuousComponentFont                             C++     CoreText
+      76       9728     128.0   FBSSetting                                        ObjC    FrontBoardServices
+      66       9488     143.8   dispatch_queue_t (serial)                         ObjC    libdispatch.dylib
+      17       9408     553.4   malloc in classDescription_locked(objc_class*)    C       QuartzCore
+      72       9296     129.1   malloc in _addToStatCache                         C       Foundation
+     152       9008      59.3   NSArray                                           ObjC    CoreFoundation
+     140       8960      64.0   NSISVariableObservation                           ObjC    CoreAutoLayout
+      14       8736     624.0   UICTFont                                          ObjC    UIFoundation
+       1       8704    8704.0   malloc in CA::Transaction::create()               C++     QuartzCore
+      47       8544     181.8   calloc in grow_refs_and_insert(weak_entry_t*, objc_object**)  C       libobjc.A.dylib
+       4       8192    2048.0   calloc in invocation function for block in CMMInitializeSRGBGammaTable()  C       ColorSync
+       2       8192    4096.0   calloc in CMMConvMatrix::Collapse(CMMMemMgr&, CMMConvNode*&)  C++     ColorSync
+      85       8160      96.0   Swift._SetStorage<Swift.Int>                      Swift   libswiftCore.dylib
+      75       8128     108.4   Class.data.methods (method_array_t)               C       libobjc.A.dylib
+       5       7984    1596.8   calloc in _hashMapRehash                          C       CoreAutoLayout
+       5       7680    1536.0   calloc in __CFTSDGetTable                         C       CoreFoundation
+       1       7680    7680.0   calloc in argb32_mark_constmask                   C       CoreGraphics
+       1       7680    7680.0   malloc in TLockedLRUCache<TFontCacheNode, 48ul>::CreateCache()  C++     libFontParser.dylib
+      95       7600      80.0   Class.data.readonly (class_ro_t)                  C       libobjc.A.dylib
+     118       7456      63.2   Class.data.extended (class_rw_ext_t)              C       libobjc.A.dylib
+      93       7440      80.0   OS_os_log                                         ObjC    libsystem_trace.dylib
+      86       6880      80.0   NSISUnrestrictedVariable                          ObjC    CoreAutoLayout
+      86       6880      80.0   NSLayoutXAxisAnchor                               ObjC    CoreAutoLayout
+       2       6656    3328.0   realloc in _CFXNotificationRegistrarAddName       C       CoreFoundation
+       1       6656    6656.0   CSCppMachTask                                     C++     CoreSymbolication
+      14       6480     462.9   NSMapTable (Weak Key Storage)                     C       Foundation
+     132       6336      48.0   NSMutableSet                                      ObjC    CoreFoundation
+      74       6256      84.5   malloc in swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool)>(swift::MetadataCacheKey, std::pair<swift::GenericCacheEntry*, bool> swift::StableAddressConcurrentReadableHashMap<swift::GenericCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)14>, swift::Mutex>::getOrInsert<swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&>(swift::MetadataCacheKey, swift::MetadataWaitQueue::Worker&, swift::MetadataRequest&, swift::TargetTypeContextDescriptor<swift::InProcess> const*&, void const* const*&)::'lambda'(swift::HashMapElementWrapper<swift::GenericCacheEntry>*, bool) const&)  C++     libswiftCore.dylib
+      53       6240     117.7   NSSet                                             ObjC    CoreFoundation
+       3       6208    2069.3   malloc in TSFNTFont::GetVariationInstances(unsigned long, std::vector<double>&) const  C++     libFontParser.dylib
+      35       6160     176.0   UICommand                                         ObjC    UIKitCore
+      12       6144     512.0   CABackingStore                                    CFType  QuartzCore
+       8       6144     768.0   UIButton                                          ObjC    UIKitCore
+       4       6144    1536.0   icu::DateFormatSymbols                            C++     libicucore.A.dylib
+       2       6144    3072.0   CFRunLoop                                         CFType  CoreFoundation
+      11       6112     555.6   _NSCoreTypesetterLayoutCache._advances (struct CGSize)  C       UIFoundation
+       9       5904     656.0   TSplicedFont                                      C++     CoreText
+      52       5808     111.7   xpc_dictionary_t                                  ObjC    libxpc.dylib
+      90       5760      64.0   _UIMenuLeafKeyCombination                         ObjC    UIKitCore
+      90       5760      64.0   _UIMenuLeafKeyboardShortcut                       ObjC    UIKitCore
+      72       5760      80.0   NSLayoutYAxisAnchor                               ObjC    CoreAutoLayout
+      71       5680      80.0   NSISRestrictedToNonNegativeVariable               ObjC    CoreAutoLayout
+      54       5536     102.5   NSMutableSet (Storage)                            C       CoreFoundation
+      40       5536     138.4   Swift._DictionaryStorage<Swift.ObjectIdentifier, (extension in UIKit):__C._UITypedStorage.(BaseValue in $186d3fbe8)>  Swift   libswiftCore.dylib
+      30       5248     174.9   CFSet (Value Storage)                             C       CoreFoundation
+     152       5216      34.3   malloc in addMethods(objc_class*, objc_selector* const*, void (* const*)(), char const**, unsigned int, bool, unsigned int*)  C       libobjc.A.dylib
+       3       5136    1712.0   calloc in object_table_rehash                     C       CoreAutoLayout
+      16       5120     320.0   icu::number::impl::ConstantMultiFieldModifier     C++     libicucore.A.dylib
+       2       5120    2560.0   malloc in CGFontIndexMapAddIndex                  C       CoreGraphics
+      29       5104     176.0   (extension in UIKit):__C._UITypedStorage.(TypedValue in $186d3fc2c)<Swift.Optional<UIKit._GlassBackgroundStyle>>  Swift   UIKitCore
+      88       4960      56.4   malloc in FindMasterFeatureMapEntry(unsigned int)::$_0::__invoke(void*)  C++     CoreText
+      62       4960      80.0   memalign in id2data(objc_object*, SyncKind, usage)  C       libobjc.A.dylib
+       6       4912     818.7   Swift._ContiguousArrayStorage<Swift.UInt8>        Swift   libswiftCore.dylib
+      61       4880      80.0   NSLayoutDimension                                 ObjC    CoreAutoLayout
+       2       4880    2440.0   malloc in swift::addImageProtocolsBlockCallbackUnsafe(void const*, void const*, unsigned long)  C++     libswiftCore.dylib
+       2       4880    2440.0   malloc in swift::addImageTypeMetadataRecordBlockCallbackUnsafe(void const*, void const*, unsigned long)  C++     libswiftCore.dylib
+     100       4864      48.6   Closure context                                   Swift   <unknown>
+      86       4864      56.6   malloc in CopyOTFeatureSettingForTypeAndSelector(unsigned short, unsigned short)::$_0::__invoke(void*)  C++     CoreText
+      43       4816     112.0   UICTFontDescriptor                                ObjC    UIFoundation
+       7       4816     688.0   icu::GregorianCalendar                            C++     libicucore.A.dylib
+      33       4752     144.0   dispatch_source_t                                 ObjC    libdispatch.dylib
+      11       4752     432.0   UIView                                            ObjC    UIKitCore
+      98       4704      48.0   NSNumber                                          ObjC    CoreFoundation
+       2       4624    2312.0   calloc in nw::object::class_def::register_method_def(nw::object::class_def::method_def const&, void (nw::object::*)())  C++     Network
+       2       4624    2312.0   calloc in nw::object::class_def::setup(std::deque<void (nw::object::*)(), nw::c_allocator<void (nw::object::*)()>>&)  C++     Network
+       3       4608    1536.0   calloc in SetUpProgramPtrs(fsg_SplineKey*)        C       libFontParser.dylib
+       1       4608    4608.0   CUIDesignLibraryCatalog                           ObjC    CoreUI
+       1       4608    4608.0   Swift._DictionaryStorage<Swift.String, Swift.String>  Swift   libswiftCore.dylib
+       1       4608    4608.0   calloc in __si_module_cache_byname_block_invoke   C       libsystem_info.dylib
+       1       4608    4608.0   malloc in -[_UIBoundingPathBitmap initWithCoder:]  C       UIKitCore
+       1       4608    4608.0   malloc in DemanglingUtilities::CSCppReusableDemanglingBuffer::CSCppReusableDemanglingBuffer()  C++     CoreSymbolication
+       1       4608    4608.0   malloc in _registerProtocolConformances(ConformanceState&, (anonymous namespace)::ConformanceSection)  C++     libswiftCore.dylib
+       1       4608    4608.0   malloc in addClassTableEntry(objc_class*, bool)   C       libobjc.A.dylib
+       1       4608    4608.0   malloc in icu::DecimalFormat::DecimalFormat(icu::DecimalFormatSymbols const*, UErrorCode&)  C++     libicucore.A.dylib
+       1       4608    4608.0   realloc in cache_t::collect_free(bucket_t*, unsigned int)  C++     libobjc.A.dylib
+      37       4576     123.7   CGColor                                           CFType  CoreGraphics
+      44       4432     100.7   calloc in _dispatch_unote_create                  C       libdispatch.dylib
+      55       4400      80.0   CFDictionary                                      ObjC    CoreFoundation
+      19       4256     224.0   _UICornerProvider                                 Swift   UIKitCore
+       6       4256     709.3   malloc in TBMPDataCache::PageForCharacter(TBaseFont const&, unsigned int) const  C++     CoreText
+      53       4240      80.0   _UITraitChangeRegistry                            ObjC    UIKitCore
+       8       4096     512.0   _UISystemBackgroundView                           ObjC    UIKitCore
+       1       4096    4096.0   calloc in ConversionManager::AddGrayConv(CMMProfile*, bool, __CFDictionary const*)  C++     ColorSync
+       1       4096    4096.0   calloc in ConversionManager::AddInvGrayConv(CMMProfile*, bool)  C++     ColorSync
+      16       3840     240.0   UIBackgroundConfiguration                         ObjC    UIKitCore
+      47       3760      80.0   NSInvocation                                      ObjC    CoreFoundation
+       8       3712     464.0   TFPFont                                           C++     libFontParser.dylib
+      11       3696     336.0   UITapGestureRecognizer                            ObjC    UIKitCore
+      90       3632      40.4   malloc in LangSysTagsWithFallback(unsigned int)::$_0::__invoke(void*)  C++     CoreText
+      56       3584      64.0   CALayer                                           ObjC    QuartzCore
+       1       3584    3584.0   Swift._DictionaryStorage<(extension in UIKit):__C._UIMenuBuilder.(Analysis in $186d3bf18).Bookkeeping.ElementIdentifier, __C.UIMenuIdentifier>  Swift   libswiftCore.dylib
+     111       3552      32.0   NSArray                                           ObjC    CoreFoundation
+      17       3536     208.0   Swift._DictionaryStorage<Swift.AnyKeyPath, Swift.Set<Swift.Int>>  Swift   libswiftCore.dylib
+       4       3392     848.0   icu::SimpleDateFormat                             C++     libicucore.A.dylib
+      82       3376      41.2   malloc in FallbackForLangSysTag(unsigned int)::$_0::__invoke(void*)  C++     CoreText
+      14       3360     240.0   UILayoutGuide                                     ObjC    UIKitCore
+      12       3232     269.3   malloc in CreatePass_ColorSpaceTransformWithCGColorConversionInfo  C       vImage
+      17       3168     186.4   CFDictionary (Weak Key Storage)                   C       CoreFoundation
+      10       3168     316.8   xpc_connection_t                                  ObjC    libxpc.dylib
+       2       3072    1536.0   calloc in BOMStorageOpenWithSys                   C       CoreUI
+       2       3072    1536.0   calloc in CMMMemMgr::CMMMemMgr()                  C++     ColorSync
+       1       3072    3072.0   malloc in MountInfoPrepare                        C       CoreServicesInternal
+      23       2944     128.0   _UITraitOverrides                                 ObjC    UIKitCore
+      26       2912     112.0   NSContentSizeLayoutConstraint                     ObjC    CoreAutoLayout
+      20       2880     144.0   malloc in NSISSparseVectorAddTermWithPlaceValueCoefficientStartingIndex  C       CoreAutoLayout
+      34       2848      83.8   malloc in objc_object::sidetable_retain(bool)     C++     libobjc.A.dylib
+      58       2784      48.0   _UICommandIdentifier                              ObjC    UIKitCore
+       6       2784     464.0   malloc in std::vector<std::pair<OTL::LookupSubtable const*, OTL::Coverage>, TInlineBufferAllocator<std::pair<OTL::LookupSubtable const*, OTL::Coverage>, 4ul>>::vector[abi:fn200100]<std::__wrap_iter<std::pair<OTL::LookupSubtable const*, OTL::Coverage> const*>, 0>(std::__wrap_iter<std::pair<OTL::LookupSubtable const*, OTL::Coverage> const*>, std::__wrap_iter<std::pair<OTL::LookupSubtable const*, OTL::Coverage> const*>)  C++     CoreText
+      86       2752      32.0   UIMenuDisplayPreferences                          ObjC    UIKitCore
+       3       2752     917.3   NSHashTable (Object Storage)                      C       Foundation
+      34       2720      80.0   NSISRestrictedToNonNegativeMarkerVariableToBeMinimized  ObjC    CoreAutoLayout
+      34       2720      80.0   NSISRestrictedToNonNegativeVariableToBeMinimized  ObjC    CoreAutoLayout
+      17       2720     160.0   Swift._DictionaryStorage<Swift.Int, Observation.ObservationRegistrar.(State in $2573f9b8c).Observation>  Swift   libswiftCore.dylib
+      13       2704     208.0   UITapRecognizer                                   ObjC    UIKitCore
+      42       2688      64.0   DTXRemoteInvocationReceipt                        ObjC    DTXConnectionServices
+      22       2688     122.2   NSDictionary (Storage)                            C       CoreFoundation
+      12       2688     224.0   malloc in TBaseFont::NthLookup<OTL::GPOS>(OTL::GPOS const&, unsigned int) const  C++     CoreText
+       8       2688     336.0   UIButtonConfigurationVisualProvider               ObjC    UIKitCore
+       8       2672     334.0   NSMapTable (Weak Value Storage)                   C       Foundation
+      41       2624      64.0   malloc in -[NSXPCInterface _locked_methodInfoForSelector:createIfNecessary:]  C       Foundation
+       2       2592    1296.0   malloc in objc_class::demangledName(bool)         C++     libobjc.A.dylib
+      52       2560      49.2   _UITraitChangeRegistry._traitUsageRecordsByMethodIMP (struct)  C       UIKitCore
+      32       2560      80.0   BKSHIDEventKeyCommand                             ObjC    BackBoardServices
+       1       2560    2560.0   UIScrollView                                      ObjC    UIKitCore
+       1       2560    2560.0   realloc in icu::UVector::ensureCapacity(int, UErrorCode&)  C++     libicucore.A.dylib
+      52       2496      48.0   Class (objc_class)                                C       libobjc.A.dylib
+      12       2496     208.0   CFRunLoopSource                                   CFType  CoreFoundation
+      31       2480      80.0   BSObjCMethod                                      ObjC    BaseBoard
+      77       2464      32.0   _UITypedStorage                                   ObjC    UIKitCore
+      17       2448     144.0   Swift._DictionaryStorage<Swift.ObjectIdentifier, Observation.ObservationTracking.Id>  Swift   libswiftCore.dylib
+      17       2448     144.0   Swift._DictionaryStorage<UIKit.(UpdateKey in $186d4569c), UIKit.(TrackingDictionary in $186d455cc).SmallCollection<Observation.ObservationTracking>>  Swift   libswiftCore.dylib
+      17       2448     144.0   Swift._SetStorage<Swift.AnyKeyPath>               Swift   libswiftCore.dylib
+      38       2432      64.0   CALayerArray                                      ObjC    QuartzCore
+       8       2432     304.0   UIButtonConfiguration                             ObjC    UIKitCore
+       8       2432     304.0   _UIFocusSelectObserverGestureRecognizer           ObjC    UIKitCore
+      44       2416      54.9   malloc in os_log_create                           C       libsystem_trace.dylib
+      30       2400      80.0   calloc in dispatch_group_async                    C       libdispatch.dylib
+       6       2352     392.0   malloc in ScalerNewBlock(memoryContext*, unsigned int, int, void*, NewScratchFlag, unsigned char, short*)  C       libFontParser.dylib
+      29       2320      80.0   NSMutableRLEArray.theList (struct _NSRefCountedRunArray)  C       Foundation
+      29       2320      80.0   UIGestureGraphNode                                ObjC    UIKitCore
+      12       2304     192.0   CA::Render::Image                                 C++     QuartzCore
+       8       2304     288.0   NSCache._cache (struct cache_s)                   C       CoreFoundation
+       8       2288     286.0   realloc in __sfvwrite                             C       libsystem_c.dylib
+      70       2240      32.0   NSSet                                             ObjC    CoreFoundation
+      35       2240      64.0   malloc in UDataMemory_createNewInstance           C       libicucore.A.dylib
+      22       2208     100.4   Swift._ContiguousArrayStorage<(extension in UIKit):__C._UIMenuBuilder.(Analysis in $186d3bf18).Bookkeeping.ElementIdentifier>  Swift   libswiftCore.dylib
+      17       2176     128.0   Swift._DictionaryStorage<Swift.ObjectIdentifier, Observation.ObservationTracking.Entry>  Swift   libswiftCore.dylib
+       4       2176     544.0   CFDateFormatter                                   CFType  CoreFoundation
+      45       2160      48.0   NSTaggedPointerStringCStringContainer             ObjC    CoreFoundation
+       4       2112     528.0   calloc in ColorSyncTransformIterate               C       ColorSync
+      43       2064      48.0   BSMutableIntegerMap                               ObjC    BaseBoard
+      32       2048      64.0   CFSet                                             ObjC    CoreFoundation
+       2       2048    1024.0   Task stack                                        Swift   libswift_Concurrency.dylib
+       1       2048    2048.0   SheetLayoutInfo                                   Swift   UIKitCore
+       1       2048    2048.0   Swift._DictionaryStorage<UIKit.(_UISwiftTraits in $186d33a08).HashableTraitToken, UIKit.UITraitDefinition.Protocol>  Swift   libswiftCore.dylib
+       1       2048    2048.0   _CTNativeGlyphStorage._advanceWidths (double[])   C       CoreText
+       1       2048    2048.0   _LSDatabase                                       ObjC    CoreServices
+       1       2048    2048.0   calloc in A8_mark_constmask(BltDepth const*, BltOp const*, MODE)  C       CoreGraphics
+       1       2048    2048.0   calloc in _os_set_32_ptr_rehash                   C       libsystem_collections.dylib
+       1       2048    2048.0   llvm::DenseMap<TypeNameCacheKey, std::pair<const char *, size_t>>  C++     libswiftCore.dylib
+      48       2016      42.0   malloc in swift::_getWitnessTable(swift::TargetProtocolConformanceDescriptor<swift::InProcess> const*, swift::TargetMetadata<swift::InProcess> const*, void const* const*)  C++     libswiftCore.dylib
+      18       2016     112.0   malloc in TOpenTypeMorph::ShapeGlyphs(SyncState&)::$_2::operator()(TFontFeatureSettingList const&, TInlineVector<std::pair<unsigned short, unsigned short>, 30ul>*) const  C++     CoreText
+      14       2016     144.0   _UILabelLayer                                     ObjC    UIKitCore
+      13       2016     155.1   Swift._ContiguousArrayStorage<Swift.UInt64>       Swift   libswiftCore.dylib
+      40       1968      49.2   __NSExactBlockVariable__                          ObjC    libsystem_blocks.dylib
+       8       1920     240.0   TTrueTypeDataForkFont                             C++     libFontParser.dylib
+       8       1920     240.0   icu::OlsonTimeZone                                C++     libicucore.A.dylib
+       5       1920     384.0   icu::DecimalFormat                                C++     libicucore.A.dylib
+      17       1904     112.0   Swift._DictionaryStorage<(extension in UIKit):__C.UIView.(CornerProviderIdentifier in $186d34410), UIKit._UICornerProvider>  Swift   libswiftCore.dylib
+      13       1872     144.0   CFPrefsPlistSource                                ObjC    CoreFoundation
+       4       1856     464.0   NSISEngine                                        ObjC    CoreAutoLayout
+      16       1792     112.0   malloc in TOpenTypePositioningEngine::PositionRuns(SyncState&, KerningStatus&)  C++     CoreText
+      11       1760     160.0   dispatch_mach_t                                   ObjC    libdispatch.dylib
+      10       1760     176.0   NSParagraphStyleExtraData                         ObjC    UIFoundation
+      27       1728      64.0   NSMutableCharacterSet                             ObjC    CoreFoundation
+      27       1728      64.0   Observation._ManagedCriticalState<Observation.ObservationRegistrar.(State in $2573f9b8c)>.(LockedBuffer in $2573f98ac)<>  Swift   libswiftObservation.dylib
+      18       1728      96.0   NSHashTable                                       ObjC    Foundation
+      20       1696      84.8   malloc in addMethod(objc_class*, objc_selector*, void (*)(), char const*, bool)  C       libobjc.A.dylib
+       2       1696     848.0   icu::RuleBasedBreakIterator::BreakCache           C++     libicucore.A.dylib
+      21       1680      80.0   calloc in _dispatch_continuation_redirect_push    C       libdispatch.dylib
+      26       1664      64.0   _NSCallStackArray                                 ObjC    Foundation
+      13       1664     128.0   _UITextSizeCache._cache (struct)                  C       UIKitCore
+       8       1664     208.0   UIAction                                          ObjC    UIKitCore
+       2       1664     832.0   calloc in CGCMSConverterCreateCachedCGvImageConverter  C       CoreGraphics
+      17       1632      96.0   UIView.CornerCenterLayoutGuides                   Swift   UIKitCore
+      23       1616      70.3   Swift._ContiguousArrayStorage<Swift.AnyObject>    Swift   libswiftCore.dylib
+      39       1600      41.0   malloc in IsOTFeatureTurnedOnByShapingEngine(unsigned int)::$_0::__invoke(void*)  C++     CoreText
+      26       1600      61.5   malloc in objc_initializeClassPair_internal(objc_class*, char const*, objc_class*, objc_class*)  C       libobjc.A.dylib
+       2       1600     800.0   icu::RuleBasedBreakIterator                       C++     libicucore.A.dylib
+      33       1584      48.0   NSConcreteData                                    ObjC    Foundation
+       3       1584     528.0   calloc in get_glyph_ideal_advances                C       CoreGraphics
+      49       1568      32.0   Class.data.protocols.lists (protocol_list_t)      C       libobjc.A.dylib
+      24       1536      64.0   _UIViewLayoutEngineRelativeAlignmentRectOriginCache  ObjC    UIKitCore
+      16       1536      96.0   NSAutoresizingMaskLayoutConstraint                ObjC    CoreAutoLayout
+      16       1536      96.0   NSISInlineStorageVariable                         ObjC    CoreAutoLayout
+      12       1536     128.0   FBSSceneObserver                                  ObjC    FrontBoardServices
+      12       1536     128.0   calloc in _dispatch_source_timer_create           C       libdispatch.dylib
+      10       1536     153.6   malloc in TSplicedFont::EvalComponents(__CFArray const*)  C++     CoreText
+       2       1536     768.0   vImageConverterRef                                CFType  libCGInterfaces.dylib
+       1       1536    1536.0   MainViewController                                Swift   TaskRunner.debug.dylib
+       1       1536    1536.0   Swift._ContiguousArrayStorage<TaskRunnerTests.PerfReport.Step>  Swift   libswiftCore.dylib
+       1       1536    1536.0   Swift._DictionaryStorage<UIKit.(_UISwiftTraits in $186d33a08).HashableMetatype, __C._UITraitTokenProtocol & Swift.AnyObject>  Swift   libswiftCore.dylib
+       1       1536    1536.0   Swift._DictionaryStorage<__C.UIMenuIdentifier, Swift.Array<(extension in UIKit):__C._UIMenuBuilder.(Analysis in $186d3bf18).Bookkeeping.ElementIdentifier>>  Swift   libswiftCore.dylib
+       1       1536    1536.0   Swift._DictionaryStorage<__C.UIMenuIdentifier, __C.UIMenu>  Swift   libswiftCore.dylib
+       1       1536    1536.0   Swift._DictionaryStorage<__C._UICommandIdentifier, __C.UICommand>  Swift   libswiftCore.dylib
+       1       1536    1536.0   UINavigationController                            ObjC    UIKitCore
+       1       1536    1536.0   icu::SharedDateFormatSymbols                      C++     libicucore.A.dylib
+       1       1536    1536.0   malloc in atexit_register                         C       libsystem_c.dylib
+       1       1536    1536.0   malloc in basename                                C       libsystem_c.dylib
+       1       1536    1536.0   malloc in doAccess                                C       CoreFoundation
+       1       1536    1536.0   malloc in std::vector<LaunchServices::URLPropertyProvider::FileProperty>::vector[abi:nn200100](std::initializer_list<LaunchServices::URLPropertyProvider::FileProperty>)  C++     CoreServices
+       1       1536    1536.0   realloc in _UIDefineNewTraitLocked                C       UIKitCore
+      31       1488      48.0   BSIntegerMap                                      ObjC    BaseBoard
+      22       1472      66.9   malloc in TFPFont::TFPFont(TFPFont const&, unsigned long, CGFontVariation const*, long, unsigned short, std::unordered_map<unsigned short, TFontNameString>*)  C++     libFontParser.dylib
+      20       1440      72.0   NSOrderedSet                                      ObjC    CoreFoundation
+      15       1440      96.0   NSBundle                                          ObjC    Foundation
+      10       1440     144.0   calloc in color_space_state_create_icc_with_profile  C       CoreGraphics
+       5       1440     288.0   PerfProbeTests                                    Swift   TaskRunnerTests
+       3       1440     480.0   realloc in ScalerNewBlock(memoryContext*, unsigned int, int, void*, NewScratchFlag, unsigned char, short*)  C       libFontParser.dylib
+      15       1424      94.9   NSHashTable (Weak Object Storage)                 C       Foundation
+       8       1408     176.0   HIDServiceClient                                  ObjC    IOKit
+      20       1376      68.8   NSConcreteValue                                   ObjC    Foundation
+       2       1376     688.0   CA::Display::EmulatorDisplay                      C++     QuartzCore
+       5       1360     272.0   NSISObjectiveLinearExpression._priorityMap (struct)  C       CoreAutoLayout
+      14       1344      96.0   CUIStyleEffectConfiguration                       ObjC    CoreUI
+      12       1344     112.0   malloc in __CGTypeRegisterInternal                C       CoreGraphics
+       6       1344     224.0   CFRunLoopMode                                     CFType  CoreFoundation
+       2       1312     656.0   malloc in CGvImage_converter_data_key_retain      C       CoreGraphics
+      27       1296      48.0   NSArray                                           ObjC    CoreFoundation
+      27       1296      48.0   UIGestureRecognizerTarget                         ObjC    UIKitCore
+      16       1280      80.0   CFBag                                             CFType  CoreFoundation
+      24       1264      52.7   malloc in method_t::getCachedDescription() const  C++     libobjc.A.dylib
+      25       1248      49.9   NSArray._list (id[])                              C       CoreFoundation
+       3       1248     416.0   malloc in TFPFont::GetHVARScalars(THVARTable const&) const  C++     libFontParser.dylib
+       7       1232     176.0   CFRunLoopObserver                                 CFType  CoreFoundation
+      19       1216      64.0   BSKeyedSettings                                   ObjC    BaseBoard
+       3       1200     400.0   malloc in TASCIIDataCache::InitProps()            C++     CoreText
+      24       1152      48.0   CUINamedRenditionInfo                             ObjC    CoreUI
+      24       1152      48.0   CUINamedRenditionInfo._bitmap (malloc)            C       CoreUI
+      24       1152      48.0   NSDictionary                                      ObjC    CoreFoundation
+       8       1152     144.0   NSMachPort                                        ObjC    CoreFoundation
+      14       1120      80.0   XCTMeasurement                                    ObjC    XCTestCore
+       6       1120     186.7   NSConcreteMutableData (Bytes Storage)             C       Foundation
+       5       1120     224.0   BSXPCServiceConnection                            ObjC    BoardServices
+       2       1120     560.0   CUICommonAssetStorage                             ObjC    CoreUI
+       2       1120     560.0   Foundation.LockedState<Foundation._LocaleICU.State>.(_Buffer in $181513ee0)<>  Swift   Foundation
+      23       1104      48.0   malloc in __associateFlagWithPreferencesKeyLocked  C       UIKitCore
+      17       1088      64.0   (extension in UIKit):__C._UITypedStorage.(TypedValue in $186d3fc2c)<(extension in UIKit):__C.UIView.(CornerBacking in $186d34458)>  Swift   UIKitCore
+      17       1088      64.0   Observation._ManagedCriticalState<Observation.ObservationTracking.State>.(LockedBuffer in $2573f98ac)<>  Swift   libswiftObservation.dylib
+       2       1088     544.0   UIDimmingView                                     ObjC    UIKitCore
+      10       1072     107.2   calloc in _value_entry_table_resize               C       libcache.dylib
+      16       1056      66.0   malloc in TFPFont::TFPFont(TFont const*, __CFString const*, timespec)  C++     libFontParser.dylib
+      11       1056      96.0   _NSCoreTypesetterLayoutCache                      ObjC    UIFoundation
+       6       1056     176.0   malloc in ripc_InitializeColorTransform           C       CoreGraphics
+       2       1056     528.0   UIScrollViewKnobLongPressGestureRecognizer        ObjC    UIKitCore
+      13       1040      80.0   __NSFontExtraData                                 ObjC    UIFoundation
+      10       1024     102.4   calloc in _entry_table_resize                     C       libcache.dylib
+       4       1024     256.0   calloc in __GetColorspaceTransformsWithTransformWithCGColorConversionInfo_block_invoke_2  C       libCGInterfaces.dylib
+      33       1008      30.5   malloc in __sel_registerName(char const*, bool, bool)  C       libobjc.A.dylib
+      21       1008      48.0   NSConcreteAttributedString                        ObjC    Foundation
+       9       1008     112.0   NSLock                                            ObjC    Foundation
+       9       1008     112.0   NSMutableParagraphStyle                           ObjC    UIFoundation
+       9       1008     112.0   UIImageSymbolConfiguration                        ObjC    UIKitCore
+       7       1008     144.0   CFPrefsManagedSource                              ObjC    CoreFoundation
+       1        992     992.0   calloc in UCCoallocNVars                          C       UpdateCycle
+      20        960      48.0   NSMethodSignature                                 ObjC    CoreFoundation
+      15        960      64.0   CALayerArray._ivars (struct)                      C       QuartzCore
+      10        960      96.0   NSPointerArray                                    ObjC    Foundation
+       5        960     192.0   BSXPCServiceConnectionEventHandler                ObjC    BoardServices
+       2        960     480.0   _UIScrollViewScrollIndicator                      ObjC    UIKitCore
+       1        944     944.0   UIWindow                                          ObjC    UIKitCore
+       2        928     464.0   UIStackView                                       ObjC    UIKitCore
+      19        912      48.0   MXMUtilizationSampleTag                           ObjC    MetricMeasurement
+      19        912      48.0   NSConcreteMutableAttributedString                 ObjC    Foundation
+      28        896      32.0   malloc in swift_getSingletonMetadata              C       libswiftCore.dylib
+      14        896      64.0   UICachedDeviceWhiteColor                          ObjC    UIKitCore
+       8        896     112.0   CGColorSpace                                      CFType  CoreGraphics
+       7        896     128.0   XCTestExpectation                                 ObjC    XCTestCore
+       4        896     224.0   dispatch_workloop_t                               ObjC    libdispatch.dylib
+       2        896     448.0   CUICommonAssetStorage._header (struct _carheader)  C       CoreUI
+      11        880      80.0   _NSCoreTypesetterLayoutCache._glyphs (ushort[])   C       UIFoundation
+      27        864      32.0   ObservationRegistrar.Extent                       Swift   libswiftObservation.dylib
+       8        864     108.0   NSAttributeDictionary                             ObjC    UIFoundation
+       8        864     108.0   calloc in swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::resize(swift::ConcurrentReadableHashMap<swift::HashMapElementWrapper<swift::GenericCacheEntry>, swift::Mutex>::IndexStorage, unsigned char, swift::HashMapElementWrapper<swift::GenericCacheEntry>*)  C++     libswiftCore.dylib
+       6        864     144.0   CFPrefsSuiteSearchListSource                      ObjC    CoreFoundation
+       6        864     144.0   CGFont                                            CFType  CoreGraphics
+       6        864     144.0   OS_dispatch_queue_runloop                         ObjC    libdispatch.dylib
+       3        864     288.0   ColorSyncProfile                                  CFType  ColorSync
+       2        864     432.0   _UIParallaxOverlayView                            ObjC    UIKitCore
+       2        864     432.0   _UITouchPassthroughView                           ObjC    UIKitCore
+       1        848     848.0   Swift._DictionaryStorage<Testing.Backtrace.(_ErrorMappingCacheKey in $107fa6814), Testing.Backtrace.(_ErrorMappingCacheEntry in $107fa6838)>  Swift   libswiftCore.dylib
+       1        848     848.0   malloc in std::vector<CSCppSectionRange>::__init_with_size[abi:ne200100]<CSCppSectionRange*, CSCppSectionRange*>(CSCppSectionRange*, CSCppSectionRange*, unsigned long)  C++     CoreSymbolication
+      13        832      64.0   CA::Render::Shmem                                 C++     QuartzCore
+      13        832      64.0   CFBasicHash                                       CFType  CoreFoundation
+      13        832      64.0   xpc_string_t                                      ObjC    libxpc.dylib
+       1        832     832.0   _UINavigationBarContentView                       ObjC    UIKitCore
+       7        816     116.6   malloc in cache_set_name                          C       libcache.dylib
+       1        816     816.0   malloc in ConformanceState::cacheResult(swift::TargetMetadata<swift::InProcess> const*, swift::TargetProtocolDescriptor<swift::InProcess> const*, (anonymous namespace)::ConformanceLookupResult, unsigned long)  C++     libswiftCore.dylib
+      10        800      80.0   calloc in dispatch_after                          C       libdispatch.dylib
+       9        800      88.9   calloc in _CFRuntimeCreateInstance                C       CoreFoundation
+       1        800     800.0   malloc in TLockedLRUCache<TTableCacheNode, 16ul>::CreateCache()  C++     libFontParser.dylib
+       1        800     800.0   malloc in TPerThreadLRUCache<TRequestCacheNode, (ThreadSpecificKey)3, 16ul>::TPerThreadLRUCache()  C++     CoreText
+      14        784      56.0   Class.data.protocols (protocol_array_t)           C       libobjc.A.dylib
+       1        784     784.0   calloc in _os_set_str_ptr_rehash                  C       libsystem_collections.dylib
+      24        768      32.0   malloc in uprv_strdup                             C       libicucore.A.dylib
+      16        768      48.0   UICGColor                                         ObjC    UIKitCore
+      11        752      68.4   malloc in _dispatch_lane_create_with_target       C       libdispatch.dylib
+       1        752     752.0   _UINavigationBarContentViewLayout                 ObjC    UIKitCore
+       2        736     368.0   CUICommonAssetStorage._bitmapKeydb (malloc)       C       CoreUI
+       2        736     368.0   CUICommonAssetStorage._facetKeysdb (malloc)       C       CoreUI
+       2        736     368.0   CUICommonAssetStorage._imagedb (malloc)           C       CoreUI
+       5        720     144.0   NSISObjectiveLinearExpression._constant (struct)  C       CoreAutoLayout
+       5        720     144.0   XCTestCaseRun                                     ObjC    XCTestCore
+       1        720     720.0   malloc in __CGColorSpaceCreateWithName_block_invoke  C       CoreGraphics
+      21        704      33.5   non-object in zone DefaultMallocZone_0x102570000          <unknown>
+      15        704      46.9   Class.data.properties (property_array_t)          C       libobjc.A.dylib
+       4        704     176.0   NSXPCConnection                                   ObjC    Foundation
+       3        704     234.7   NSData                                            ObjC    Foundation
+       1        704     704.0   UINavigationBar                                   ObjC    UIKitCore
+       1        688     688.0   Swift._DictionaryStorage<Testing.Tag, Testing.Tag.Color>  Swift   libswiftCore.dylib
+       1        688     688.0   _UINavigationBarTitleControl                      ObjC    UIKitCore
+       1        688     688.0   _UIRootPresentationController                     ObjC    UIKitCore
+      14        672      48.0   Swift weak reference storage                      C       libswiftCore.dylib
+      14        672      48.0   _UITextAttributeDictionaryImplI                   ObjC    UIKitCore
+       7        672      96.0   NSISObjectiveLinearExpression                     ObjC    CoreAutoLayout
+       7        672      96.0   XCTContext                                        ObjC    XCTestCore
+       7        672      96.0   dispatch_semaphore_t                              ObjC    libdispatch.dylib
+       3        672     224.0   _UIOrderedLayoutArrangement                       ObjC    UIKitCore
+       1        672     672.0   UINavigationItem                                  ObjC    UIKitCore
+       1        656     656.0   malloc in swift_getObjCClassMetadata              C       libswiftCore.dylib
+      20        640      32.0   NSMethodSignature._frameDescriptor (struct NSMethodFrameDescriptor)  C       CoreFoundation
+      20        640      32.0   NSMutableRLEArray                                 ObjC    Foundation
+      10        640      64.0   BSMutableKeyedSettings                            ObjC    BaseBoard
+       8        640      80.0   BSObjCProtocol                                    ObjC    BaseBoard
+       8        640      80.0   NSXPCInterface                                    ObjC    Foundation
+       8        640      80.0   UICachedDeviceRGBColor                            ObjC    UIKitCore
+       8        640      80.0   UIDynamicCatalogSystemColor                       ObjC    UIKitCore
+       2        640     320.0   CGContextDelegate                                 CFType  CoreGraphics
+       2        640     320.0   _UISystemGestureGateGestureRecognizer             ObjC    UIKitCore
+       2        640     320.0   malloc in __setenv_locked                         C       libsystem_c.dylib
+      13        624      48.0   NSDictionary                                      ObjC    CoreFoundation
+      13        624      48.0   _UITextSizeCache                                  ObjC    UIKitCore
+       3        624     208.0   NSPointerArray (Object Storage)                   C       Foundation
+       3        624     208.0   TTrueTypeScaler                                   C++     libFontParser.dylib
+       3        624     208.0   calloc in CGFontGetAutohinter                     C       CoreGraphics
+       3        624     208.0   malloc in MFileReference::MFileReference(char const*)  C++     libFontParser.dylib
+       3        624     208.0   malloc in TGlyphOutlineDictionaryCache<unsigned short, 64ul, 512ul>::AddPair(unsigned int, CGPath const*)  C++     libFontParser.dylib
+       3        624     208.0   malloc in std::vector<char, TInlineBufferAllocator<char, 64ul>>::__vallocate[abi:fe200100](unsigned long)  C++     libFontParser.dylib
+       1        624     624.0   realloc in _CFXNotificationRegistrarAddObject     C       CoreFoundation
+       2        608     304.0   calloc in RIPLayerCreateWithData                  C       CoreGraphics
+       1        608     608.0   TBaseFont                                         C++     CoreText
+       1        608     608.0   UIDropShadowView                                  ObjC    UIKitCore
+       1        608     608.0   malloc in (anonymous namespace)::TSingleAttrDescriptorCache::TSingleAttrDescriptorCache()  C++     CoreText
+       9        576      64.0   BSObjCIvar                                        ObjC    BaseBoard
+       9        576      64.0   _UILabelAttributedStringContent                   ObjC    UIKitCore
+       4        576     144.0   CFPrefsSearchListSource                           ObjC    CoreFoundation
+       4        576     144.0   malloc in CFCharacterSetCreateWithCharactersInString  C       CoreFoundation
+       3        576     192.0   CFXNotificationRegistrar                          CFType  CoreFoundation
+       3        576     192.0   TGlyphOutlineDictionaryCache<unsigned short, 64ul, 512ul>  C++     libFontParser.dylib
+       2        576     288.0   calloc in cache_create                            C       libcache.dylib
+       1        576     576.0   _UINavigationBarLargeTitleView                    ObjC    UIKitCore
+       7        560      80.0   _NSAutoresizingMaskXAxisAnchor                    ObjC    CoreAutoLayout
+       7        560      80.0   _UIFontSystemCacheKey                             ObjC    UIFoundation
+       5        560     112.0   DTXMessage                                        ObjC    DTXConnectionServices
+       5        560     112.0   calloc in _dispatch_unote_register_muxed          C       libdispatch.dylib
+       1        560     560.0   UIScrollViewPanGestureRecognizer                  ObjC    UIKitCore
+       1        560     560.0   UIVisualEffectView                                ObjC    UIKitCore
+       1        560     560.0   _UIBarBackgroundShadowContentImageView            ObjC    UIKitCore
+       1        560     560.0   _UIBarBackgroundShadowView                        ObjC    UIKitCore
+      17        544      32.0   (extension in UIKit):__C._UITypedStorage.(TypedValue in $186d3fc2c)<Swift.Optional<(extension in UIKit):__C.UIView.(CornerCenterLayoutGuides in $186d3ae04)>>  Swift   UIKitCore
+      17        544      32.0   (extension in UIKit):__C._UITypedStorage.(TypedValue in $186d3fc2c)<Swift.Optional<UIKit.(TrackingDictionary in $186d455cc)>>  Swift   UIKitCore
+      17        544      32.0   TrackingDictionary                                Swift   UIKitCore
+       4        544     136.0   calloc in ripc_Initialize                         C       CoreGraphics
+       4        544     136.0   realloc in __CFSafelyReallocateWithAllocatorImpl  C       CoreFoundation
+       2        544     272.0   calloc in _BOMFreeListAllocate                    C       CoreUI
+       2        544     272.0   calloc in os_set_32_ptr_init                      C       libsystem_collections.dylib
+       2        544     272.0   calloc in os_set_64_ptr_init                      C       libsystem_collections.dylib
+       1        544     544.0   IOHIDEventSystemClient                            CFType  IOKit
+       1        544     544.0   _UIBarBackground                                  ObjC    UIKitCore
+       1        544     544.0   _UIParallaxTransitionPanGestureRecognizer         ObjC    UIKitCore
+      11        528      48.0   FBSComponentScene                                 ObjC    FrontBoardServices
+       1        528     528.0   NSOperationQueue                                  ObjC    Foundation
+       1        528     528.0   SecTask                                           CFType  Security
+       1        528     528.0   UITransitionView                                  ObjC    UIKitCore
+       1        528     528.0   UIWindowScene                                     ObjC    UIKitCore
+       1        528     528.0   calloc in _CFRuntimeRegisterClass                 C       CoreFoundation
+       1        528     528.0   calloc in os_map_64_init                          C       libsystem_collections.dylib
+      16        512      32.0   malloc in _CFXNotificationRegistrarAddObject      C       CoreFoundation
+       8        512      64.0   CAFilter                                          ObjC    QuartzCore
+       8        512      64.0   NSCache                                           ObjC    CoreFoundation
+       8        512      64.0   UIControlTargetAction                             ObjC    UIKitCore
+       8        512      64.0   _TIPreferenceDomain                               ObjC    TextInput
+       8        512      64.0   _UISelectionInteraction                           ObjC    UIKitCore
+       6        512      85.3   calloc in ResolveCacheStrike(TStrikeDescription const&)  C       libFontParser.dylib
+       2        512     256.0   CGCMSConverter                                    CFType  CoreGraphics
+       2        512     256.0   FBSDisplayConfiguration                           ObjC    FrontBoardServices
+       2        512     256.0   MTTintingFilteringMaterialSettings                ObjC    CoreMaterial
+       1        512     512.0   SwiftTestingExecutionExtension                    Swift   libXCTestSwiftSupport.dylib
+       1        512     512.0   UIApplication                                     ObjC    UIKitCore
+       1        496     496.0   UIBarButtonItem                                   ObjC    UIKitCore
+       1        496     496.0   malloc in __CFGetConverter                        C       CoreFoundation
+      10        480      48.0   BSMutableSettings                                 ObjC    BaseBoard
+      10        480      48.0   UIApplicationSceneSettingsDiffInspector           ObjC    UIKitCore
+       6        480      80.0   BSAuditToken                                      ObjC    BaseBoard
+       6        480      80.0   _NSAutoresizingMaskYAxisAnchor                    ObjC    CoreAutoLayout
+       6        480      80.0   calloc in os_state_add_handler                    C       libsystem_trace.dylib
+       5        480      96.0   dispatch_group_t                                  ObjC    libdispatch.dylib
+       3        480     160.0   _UIAlignedLayoutArrangement                       ObjC    UIKitCore
+       2        480     240.0   URLParseInfo                                      Swift   Foundation
+       1        480     480.0   _UIButtonBarStackView                             ObjC    UIKitCore
+       1        480     480.0   _UIVisualEffectBackdropView                       ObjC    UIKitCore
+      29        464      16.0   NSMutableDictionary.cow (struct __cow_state_t)    C       CoreFoundation
+       1        464     464.0   GanttView                                         Swift   TaskRunner.debug.dylib
+       1        464     464.0   UILayoutContainerView                             ObjC    UIKitCore
+       1        464     464.0   malloc in __ColorSyncProfileCreateWithName_block_invoke  C       ColorSync
+      14        448      32.0   _UILabelLegacyImpl                                ObjC    UIKitCore
+       4        448     112.0   ColorSyncTRC                                      CFType  ColorSync
+       4        448     112.0   XCTFuture                                         ObjC    XCTestCore
+       4        448     112.0   malloc in icu::number::SimpleNumberFormatter::initialize(icu::Locale const&, icu::DecimalFormatSymbols const&, UNumberGroupingStrategy, UErrorCode&)  C++     libicucore.A.dylib
+       2        448     224.0   _LocaleICU                                        Swift   Foundation
+       1        448     448.0   _UINavigationBarModernPromptView                  ObjC    UIKitCore
+       1        448     448.0   calloc in __si_module_static_search_block_invoke  C       libsystem_info.dylib
+       9        432      48.0   NSMutableOrderedSet                               ObjC    CoreFoundation
+       7        432      61.7   malloc in __Balloc_D2A                            C       libsystem_c.dylib
+       3        432     144.0   XCTestSuiteRun                                    ObjC    XCTestCore
+       3        432     144.0   malloc in TFPFont::GetFontInfo() const            C++     libFontParser.dylib
+       1        432     432.0   TMMapSymbolOwnerData                              C++     CoreSymbolication
+       1        432     432.0   UINavigationTransitionView                        ObjC    UIKitCore
+       1        432     432.0   UIViewControllerWrapperView                       ObjC    UIKitCore
+       1        432     432.0   _UIIntrinsicContentSizeInvalidationForwardingWrapperView  ObjC    UIKitCore
+       1        432     432.0   _UIPointerInteractionAssistantEffectContainerView  ObjC    UIKitCore
+       2        416     208.0   CGContext                                         CFType  CoreGraphics
+       2        416     208.0   Implementation                                    Swift   UIKitCore
+       2        416     208.0   NSTimer                                           ObjC    CoreFoundation
+       2        416     208.0   calloc in ripc_GetRenderingState                  C       CoreGraphics
+       1        416     416.0   CTRun                                             CFType  CoreText
+       1        416     416.0   Swift._DictionaryStorage<Foundation.LocaleCache.State.IdentifierAndPrefs, Foundation._NSSwiftLocale>  Swift   libswiftCore.dylib
+       1        416     416.0   UIKeyboardSceneDelegate                           ObjC    UIKitCore
+       1        416     416.0   _UINavigationBarLayout                            ObjC    UIKitCore
+       5        400      80.0   NSISRestrictedToNonNegativeMarkerVariable         ObjC    CoreAutoLayout
+       2        400     200.0   NSSet (Storage)                                   C       CoreFoundation
+       1        400     400.0   _UIKeyboardChangedInformation                     ObjC    UIKitCore
+       1        400     400.0   calloc in GetTraitCollectionTSD                   C       UIKitCore
+       1        400     400.0   realloc in objc::SafeRanges::add(unsigned long, unsigned long)  C++     libobjc.A.dylib
+      24        384      16.0   NSDictionary.cow (struct __cow_state_t)           C       CoreFoundation
+      13        384      29.5   xpc_string_t (Storage)                            C       libxpc.dylib
+       8        384      48.0   BSZeroingWeakReference                            ObjC    BaseBoard
+       8        384      48.0   CUIDesignColor                                    ObjC    CoreUI
+       8        384      48.0   _NSXPCConnectionClassCache                        ObjC    Foundation
+       6        384      64.0   NSConcreteMutableData                             ObjC    Foundation
+       6        384      64.0   XCTPromise                                        ObjC    XCTestCore
+       6        384      64.0   _UITraitRegistration                              ObjC    UIKitCore
+       6        384      64.0   malloc in CGColorTransformConvertColorComponents  C       CoreGraphics
+       4        384      96.0   NSISEngine._colTables (malloc)                    C       CoreAutoLayout
+       4        384      96.0   NSISEngine._rowTables (malloc)                    C       CoreAutoLayout
+       4        384      96.0   _NSXPCConnectionExportedObjectTable               ObjC    Foundation
+       4        384      96.0   _UIVisualEffectFilterEntry                        ObjC    UIKitCore
+       3        384     128.0   TFileDataReference                                C++     libFontParser.dylib
+       3        384     128.0   THVARTable                                        C++     libFontParser.dylib
+       3        384     128.0   calloc in get_font_info                           C       CoreGraphics
+       3        384     128.0   malloc in icu::RuleBasedBreakIterator::RuleBasedBreakIterator(UDataMemory*, UErrorCode&)  C++     libicucore.A.dylib
+       2        384     192.0   UIDeferredMenuElement                             ObjC    UIKitCore
+       1        384     384.0   _UINavigationInteractiveTransition                ObjC    UIKitCore
+       1        368     368.0   CUICommonAssetStorage._colordb (malloc)           C       CoreUI
+       1        368     368.0   _CSStore                                          ObjC    CoreServicesStore
+      22        352      16.0   NSMutableSet.cow (struct __cow_state_t)           C       CoreFoundation
+       2        352     176.0   ColorSyncTransformIterator                        CFType  ColorSync
+       2        352     176.0   UIPressesEvent                                    ObjC    UIKitCore
+       2        352     176.0   _NSThreadData                                     ObjC    Foundation
+       2        352     176.0   malloc in TFPFont::GetVariationAxes(unsigned long*) const  C++     libFontParser.dylib
+       7        336      48.0   NSPointerArray (Weak Object Storage)              C       Foundation
+       7        336      48.0   XCTActivityRecordStack                            ObjC    XCTestCore
+       7        336      48.0   calloc in _NewPage                                C       CoreUI
+       5        336      67.2   xpc_array_t (Storage)                             C       libxpc.dylib
+       3        336     112.0   BSXPCServiceConnectionMessage                     ObjC    BoardServices
+       3        336     112.0   _UIOLAConfigurationHistory                        ObjC    UIKitCore
+       1        336     336.0   NSCoreTypesetter._reserved (malloc)               C       UIFoundation
+       1        336     336.0   Swift._SetStorage<Swift.OpaquePointer>            Swift   libswiftCore.dylib
+       1        336     336.0   UIHoverGestureRecognizer                          ObjC    UIKitCore
+       1        336     336.0   UIScreen                                          ObjC    UIKitCore
+       1        336     336.0   UIScrollViewDelayedTouchesBeganGestureRecognizer  ObjC    UIKitCore
+       1        336     336.0   XCTestConfiguration                               ObjC    XCTestCore
+       1        336     336.0   _FileCache                                        CFType  CoreServicesInternal
+       7        320      45.7   malloc in CSCppDeferredDemangler::demangledNameForSymbolImpl<CSCppMMapSymbol>(CSCppMMapSymbol const*, char const*)  C++     CoreSymbolication
+       5        320      64.0   BSSimpleAssertion                                 ObjC    BaseBoard
+       5        320      64.0   BSXPCServiceConnectionEndpoint                    ObjC    BoardServices
+       5        320      64.0   XCTTestInvocationDescriptor                       ObjC    XCTestCore
+       5        320      64.0   XCTWaiter                                         ObjC    XCTestCore
+       5        320      64.0   _UIFontTextStyleCacheKey                          ObjC    UIFoundation
+       4        320      80.0   NSArray (Storage)                                 C       CoreFoundation
+       4        320      80.0   Swift.ReferenceWritableKeyPath<UIKit._UICornerProvider, Swift.Optional<Swift.Double>>  Swift   libswiftCore.dylib
+       4        320      80.0   UIDynamicSystemColor                              ObjC    UIKitCore
+       4        320      80.0   UIScrollEdgeEffect.State                          Swift   UIKitCore
+       4        320      80.0   XCTWaiterWait                                     ObjC    XCTestCore
+       4        320      80.0   __DataStorage                                     Swift   Foundation
+       4        320      80.0   calloc in fetch_cache(bool)                       C       libobjc.A.dylib
+       4        320      80.0   malloc in _objc_fetch_pthread_data                C       libobjc.A.dylib
+       3        320     106.7   malloc in CSCppSymbolOwnerCache::symbol_owner_data(CSCppSymbolOwner*, bool, bool, bool, bool)  C++     CoreSymbolication
+       2        320     160.0   ColorSyncTransform                                CFType  ColorSync
+       2        320     160.0   calloc in CGBitmapContextInfoCreate               C       CoreGraphics
+       2        320     160.0   calloc in CGGStateCreate                          C       CoreGraphics
+       2        320     160.0   malloc in CGGStateClipReset                       C       CoreGraphics
+       1        320     320.0   _UIZoomEdgeFeedbackGenerator                      ObjC    UIKitCore
+       7        304      43.4   malloc in _dispatch_mach_create                   C       libdispatch.dylib
+       5        304      60.8   xpc_array_t                                       ObjC    libxpc.dylib
+       3        304     101.3   Swift._ContiguousArrayStorage<System.SystemChar>  Swift   libswiftCore.dylib
+       1        304     304.0   BKSHIDEventDeliveryManager                        ObjC    BackBoardServices
+       1        304     304.0   Swift._ContiguousArrayStorage<__C.UIKeyCommand>   Swift   libswiftCore.dylib
+       1        304     304.0   UIMotionEvent                                     ObjC    UIKitCore
+       1        304     304.0   UIPhysicalKeyboardEvent                           ObjC    UIKitCore
+       1        304     304.0   _UIDragAutoScrollGestureRecognizer                ObjC    UIKitCore
+       1        304     304.0   _UIPressGestureRecognizer                         ObjC    UIKitCore
+       1        304     304.0   _UIRemoteKeyboards                                ObjC    UIKitCore
+       9        288      32.0   NSRLEArray                                        ObjC    Foundation
+       6        288      48.0   __NSObserver                                      ObjC    Foundation
+       6        288      48.0   malloc in TBaseFont::GetMergeTable() const        C++     CoreText
+       3        288      96.0   BSServiceInitiatingConnection                     ObjC    BoardServices
+       3        288      96.0   UIApplicationSceneSettings                        ObjC    UIKitCore
+       3        288      96.0   _NSCachedAttributedString                         ObjC    UIFoundation
+       2        288     144.0   CGColorTransformCache                             CFType  CoreGraphics
+       2        288     144.0   dispatch_queue_t (concurrent)                     ObjC    libdispatch.dylib
+       2        288     144.0   malloc in mach_msg_overwrite                      C       libsystem_kernel.dylib
+       1        288     288.0   CTLine                                            CFType  CoreText
+       1        288     288.0   Task stack                                        Swift   libswift_Concurrency.dylib
+       1        288     288.0   UIEventFetcher                                    ObjC    UIKitCore
+      17        272      16.0   NSMutableArray.cow (struct __cow_state_t)         C       CoreFoundation
+       5        272      54.4   malloc in color_space_state_create_icc_with_profile  C       CoreGraphics
+       3        272      90.7   malloc in _findIndexForKey                        C       CoreUI
+       2        272     136.0   malloc in CSCppSymbolOwner::CSCppSymbolOwner(CSCppSymbolOwner const&)  C++     CoreSymbolication
+       1        272     272.0   CAContext._impl (malloc)                          C       QuartzCore
+       1        272     272.0   Swift._ContiguousArrayStorage<TaskRunner.TaskSpec>  Swift   libswiftCore.dylib
+       1        272     272.0   UIFocusContainerGuide                             ObjC    UIKitCore
+       1        272     272.0   _UIButtonBar                                      ObjC    UIKitCore
+       1        272     272.0   _UINavigationBarVisualProviderModernIOS           ObjC    UIKitCore
+       1        272     272.0   calloc in os_set_str_ptr_init                     C       libsystem_collections.dylib
+       1        272     272.0   malloc in CFBasicHashGetPtrIndex                  C       CoreFoundation
+       1        272     272.0   malloc in __CFBasicHashGetPtrIndex_block_invoke   C       CoreFoundation
+       1        272     272.0   malloc in dyld4::APIs::setErrorString(char const*, ...)  C++     dyld_sim
+       7        256      36.6   CA::Render::Vector                                C++     QuartzCore
+       4        256      64.0   BSServiceInterface                                ObjC    BoardServices
+       4        256      64.0   CA::Render::Filter                                C++     QuartzCore
+       4        256      64.0   NSArray                                           ObjC    CoreFoundation
+       4        256      64.0   _NSXPCConnectionImportInfo                        ObjC    Foundation
+       4        256      64.0   _NSXPCConnectionRequestedReplies                  ObjC    Foundation
+       4        256      64.0   _UICache                                          ObjC    UIFoundation
+       2        256     128.0   BSDescriptionStyle                                ObjC    BaseBoard
+       2        256     128.0   CGColorTransform                                  CFType  CoreGraphics
+       2        256     128.0   MTCoreMaterialVisualStyling                       ObjC    CoreMaterial
+       2        256     128.0   calloc in __GetColorspaceTransformsWithTransformWithCGColorConversionInfo_block_invoke_3  C       libCGInterfaces.dylib
+       1        256     256.0   DTXConnection                                     ObjC    DTXConnectionServices
+       1        256     256.0   Testing.Locked<Testing.Event.HumanReadableOutputRecorder.(_Context in $107fa6cf8)>.(_Storage in $107fa685c)<>  Swift   Testing
+       1        256     256.0   UITouchesEvent                                    ObjC    UIKitCore
+       5        240      48.0   BSLogStateCaptureEntry                            ObjC    BaseBoard
+       5        240      48.0   BSServiceDispatchQueue                            ObjC    BoardServices
+       5        240      48.0   BSStateCaptureInvalidator                         ObjC    BaseBoard
+       5        240      48.0   _UIAssertionController                            ObjC    UIKitCore
+       5        240      48.0   _XCTTestIdentifier_Double                         ObjC    XCTestCore
+       5        240      48.0   calloc in _NSBitSetResize                         C       CoreAutoLayout
+       3        240      80.0   Swift.ReferenceWritableKeyPath<UIKit._UICornerProvider, Swift.Optional<__C.UICoordinateSpace & Swift.AnyObject>>  Swift   libswiftCore.dylib
+       3        240      80.0   _UIALAConfigurationHistory                        ObjC    UIKitCore
+       1        240     240.0   CFAllocator                                       CFType  CoreFoundation
+       1        240     240.0   ContainerImplementation                           Swift   UIKitCore
+       1        240     240.0   _CUIRawDataRendition                              ObjC    CoreUI
+       1        240     240.0   _UIEdgeFeedbackGeneratorConfiguration             ObjC    UIKitCore
+       1        240     240.0   _UIKeyWindowEvaluator                             ObjC    UIKitCore
+       1        240     240.0   _UIScrollViewContentOffsetGuide                   ObjC    UIKitCore
+       1        240     240.0   _UIScrollViewLayoutGuide                          ObjC    UIKitCore
+       1        240     240.0   icu::Locale                                       C++     libicucore.A.dylib
+       1        240     240.0   malloc in std::basic_string<char>::__init_copy_ctor_external(char const*, unsigned long)  C++     CoreEmoji
+       1        240     240.0   malloc in swift::LockingConcurrentMap<(anonymous namespace)::TupleCacheEntry, (anonymous namespace)::TupleCacheStorage>::getOrInsert<(anonymous namespace)::TupleCacheEntry::Key, swift::MetadataRequest&, swift::TargetValueWitnessTable<swift::InProcess> const*&>((anonymous namespace)::TupleCacheEntry::Key, swift::MetadataRequest&, swift::TargetValueWitnessTable<swift::InProcess> const*&)  C++     libswiftCore.dylib
+       1        240     240.0   malloc in swift_getExistentialTypeMetadata        C       libswiftCore.dylib
+       7        224      32.0   CA::Render::KeyValue                              C++     QuartzCore
+       4        224      56.0   malloc in _BOMFreeListAllocate                    C       CoreUI
+       4        224      56.0   malloc in update_cache                            C       CoreGraphics
+       2        224     112.0   CUIStructuredThemeStore                           ObjC    CoreUI
+       2        224     112.0   ColorSyncMatrix                                   CFType  ColorSync
+       2        224     112.0   DTXChannel                                        ObjC    DTXConnectionServices
+       2        224     112.0   NSClassicMapTable                                 ObjC    Foundation
+       2        224     112.0   NSParagraphStyle                                  ObjC    UIFoundation
+       2        224     112.0   UIPointerInteraction                              ObjC    UIKitCore
+       2        224     112.0   malloc in objc_object::sidetable_setWeaklyReferenced_nolock()  C++     libobjc.A.dylib
+       2        224     112.0   malloc in ripc_GetRenderingState                  C       CoreGraphics
+       2        224     112.0   malloc in std::vector<TRangeValue<Pointer64, unsigned long long>>::__init_with_size[abi:ne200100]<TRangeValue<Pointer64, unsigned long long>*, TRangeValue<Pointer64, unsigned long long>*>(TRangeValue<Pointer64, unsigned long long>*, TRangeValue<Pointer64, unsigned long long>*, unsigned long)  C++     CoreSymbolication
+       1        224     224.0   NSRecursiveLock                                   ObjC    Foundation
+       1        224     224.0   NSStringDrawingContext                            ObjC    UIFoundation
+       1        224     224.0   UIEventEnvironment                                ObjC    UIKitCore
+       1        224     224.0   _UIPencilEvent                                    ObjC    UIKitCore
+       7        208      29.7   malloc in _newBOMTree                             C       CoreUI
+       4        208      52.0   CA::Render::String                                C++     QuartzCore
+       1        208     208.0   NSCoreTypesetter                                  ObjC    UIFoundation
+       1        208     208.0   NSParagraphArbitrator                             ObjC    UIFoundation
+       1        208     208.0   Swift._DictionaryStorage<System.FilePath, Dyld.AARDecoder.FileRecord>  Swift   libswiftCore.dylib
+       1        208     208.0   UIInputViewSet                                    ObjC    UIKitCore
+       1        208     208.0   XCTInProcessSymbolicationService                  ObjC    XCTestCore
+       1        208     208.0   _UIApplicationInfoParser                          ObjC    UIKitCore
+       1        208     208.0   malloc in _CFProcessPath                          C       CoreFoundation
+       1        208     208.0   malloc in std::vector<(anonymous namespace)::FeatureMapEntry, TInlineBufferAllocator<(anonymous namespace)::FeatureMapEntry, 10ul>>::push_back[abi:fn200100]((anonymous namespace)::FeatureMapEntry const&)  C++     CoreText
+       4        192      48.0   NSISEngine._engineVarTable (struct)               C       CoreAutoLayout
+       4        192      48.0   NSIndexSet                                        ObjC    Foundation
+       4        192      48.0   NSOrderedSet                                      ObjC    CoreFoundation
+       4        192      48.0   NSUUID                                            Swift   Foundation
+       4        192      48.0   NSUnitConverterLinear                             ObjC    Foundation
+       4        192      48.0   UIScrollEdgeEffect                                ObjC    UIKitCore
+       4        192      48.0   _NSXPCConnectionExpectedReplies                   ObjC    Foundation
+       4        192      48.0   _UITextAttributeDictionaryImplM                   ObjC    UIKitCore
+       4        192      48.0   calloc in create_private_data_with_path_and_name  C       CoreGraphics
+       4        192      48.0   icu::number::impl::AdoptingSignumModifierStore    C++     libicucore.A.dylib
+       4        192      48.0   malloc in cacheCanonicalSpecializedMetadata(swift::TargetTypeContextDescriptor<swift::InProcess> const*, long*)::$_0::__invoke(void*)  C++     libswiftCore.dylib
+       4        192      48.0   malloc in icu::SimpleDateFormat::initSimpleNumberFormatter(UErrorCode&)  C++     libicucore.A.dylib
+       4        192      48.0   malloc in icu::UVector32::_init(int, UErrorCode&)  C++     libicucore.A.dylib
+       4        192      48.0   xpc_endpoint_t                                    ObjC    libxpc.dylib
+       3        192      64.0   BSXPCCoder                                        ObjC    BaseBoard
+       3        192      64.0   BSXPCServiceConnectionChildContext                ObjC    BoardServices
+       3        192      64.0   NSDateFormatter                                   ObjC    Foundation
+       3        192      64.0   Swift._ContiguousArrayStorage<Swift.String>       Swift   libswiftCore.dylib
+       3        192      64.0   Swift._ContiguousArrayStorage<__C.UIMenuElement>  Swift   libswiftCore.dylib
+       3        192      64.0   _UIPointerInteractionHoverDriver                  ObjC    UIKitCore
+       3        192      64.0   _UIPointerInteractionPencilHoverDriver            ObjC    UIKitCore
+       3        192      64.0   malloc in ucptrie_openFromBinary                  C       libicucore.A.dylib
+       2        192      96.0   BPList.Metadata                                   Swift   Dyld
+       2        192      96.0   BSServiceConnectionEndpointMonitor                ObjC    BoardServices
+       2        192      96.0   DTXResourceTracker                                ObjC    DTXConnectionServices
+       2        192      96.0   FBSDisplayMode                                    ObjC    FrontBoardServices
+       2        192      96.0   NSKeyValueMethodGetter                            ObjC    Foundation
+       2        192      96.0   UIApplicationSceneClientSettings                  ObjC    UIKitCore
+       2        192      96.0   UISApplicationSupportDisplayEdgeInfo              ObjC    UIKitServices
+       2        192      96.0   XCTestSuite                                       ObjC    XCTestCore
+       2        192      96.0   calloc in CGGStateReset                           C       CoreGraphics
+       2        192      96.0   calloc in color_transform_create                  C       CoreGraphics
+       2        192      96.0   malloc in CGRenderingStateCreate                  C       CoreGraphics
+       1        192     192.0   IOHIDEventQueue                                   CFType  IOKit
+       1        192     192.0   _UIButtonBarButtonVisualProviderIOS               ObjC    UIKitCore
+       1        192     192.0   _UINavigationParallaxTransition                   ObjC    UIKitCore
+       1        192     192.0   calloc in ripc_DrawPath                           C       CoreGraphics
+       1        176     176.0   FBSScene                                          ObjC    FrontBoardServices
+       1        176     176.0   RBSConnection                                     ObjC    RunningBoardServices
+       1        176     176.0   UIWheelEvent                                      ObjC    UIKitCore
+       1        176     176.0   _CalendarGregorian                                Swift   Foundation
+       1        176     176.0   _UIBarBackgroundLayoutLegacy                      ObjC    UIKitCore
+       1        176     176.0   _UIFocusSystemSceneComponent                      ObjC    UIKitCore
+       1        176     176.0   _UINavigationBarLargeTitleViewLayout              ObjC    UIKitCore
+       1        176     176.0   _UISEGestureFeatureSettings                       ObjC    UIKitCore
+       1        176     176.0   malloc in TTypesetterAttrString::Initialize(__CFAttributedString const*, bool)  C++     CoreText
+       1        176     176.0   malloc in _CFUnsandboxedHomeDirectoryForCurrentUser  C       CoreFoundation
+       1        176     176.0   malloc in u_setDataDirectory                      C       libicucore.A.dylib
+       5        160      32.0   NSCountedSet                                      ObjC    Foundation
+       5        160      32.0   malloc in swift::runtime::SwiftTLSContext::get()  C++     libswiftCore.dylib
+       4        160      40.0   CA::Render::Array                                 C++     QuartzCore
+       4        160      40.0   calloc in _fetchInitializingClassList(bool)       C       libobjc.A.dylib
+       4        160      40.0   malloc in CA::Render::add_observer(CA::Render::NotificationName, CA::Render::Object*, void (*)(CA::Render::Object*, void*, void*), void*, bool)  C++     QuartzCore
+       4        160      40.0   malloc in NSSliceInitWithSlice                    C       Foundation
+       2        160      80.0   BKSHIDEventPolicyObservation                      ObjC    BackBoardServices
+       2        160      80.0   BSMachPortTaskNameRight                           ObjC    BaseBoard
+       2        160      80.0   CFBasicHash                                       CFType  Foundation
+       2        160      80.0   CFPrefsSource                                     ObjC    CoreFoundation
+       2        160      80.0   FBSDisplayIdentity                                ObjC    FrontBoardServices
+       2        160      80.0   FBSSceneIdentityToken                             ObjC    FrontBoardServices
+       2        160      80.0   NSHashTable.slice.internalProps (struct NSSliceInternalProperties)  C       Foundation
+       2        160      80.0   NSMapTable.keys.internalProps (struct NSSliceInternalProperties)  C       Foundation
+       2        160      80.0   NSMapTable.values.internalProps (struct NSSliceInternalProperties)  C       Foundation
+       2        160      80.0   NSRunLoop                                         ObjC    CoreFoundation
+       2        160      80.0   RBSInheritance                                    ObjC    RunningBoardServices
+       2        160      80.0   ScrollPocketCollectorModel                        Swift   UIKitCore
+       2        160      80.0   UISheetPresentationControllerDetent               ObjC    UIKitCore
+       2        160      80.0   UIWindowLayer                                     ObjC    UIKitCore
+       2        160      80.0   _SwiftURL                                         Swift   Foundation
+       2        160      80.0   _UIVisualEffectHost                               ObjC    UIKitCore
+       2        160      80.0   _UIVisualEffectViewBackdropCaptureGroup           ObjC    UIKitCore
+       2        160      80.0   _UIWindowTransformLayer                           ObjC    UIKitCore
+       2        160      80.0   calloc in _dispatch_apply_with_attr_f             C       libdispatch.dylib
+       2        160      80.0   calloc in _dispatch_timer_heap_grow               C       libdispatch.dylib
+       2        160      80.0   malloc in _CFBundleIngestResultForBundleCache     C       CoreFoundation
+       2        160      80.0   malloc in icu::RuleBasedBreakIterator::RuleBasedBreakIterator(UErrorCode*)  C++     libicucore.A.dylib
+       2        160      80.0   pthread_mutex_t                                   C       libpthread.dylib
+       2        160      80.0   xpc_pipe_t                                        ObjC    libxpc.dylib
+       1        160     160.0   CSCppSymbolicator                                 C++     CoreSymbolication
+       1        160     160.0   FBSWorkspaceScenesClient                          ObjC    FrontBoardServices
+       1        160     160.0   Queue                                             Swift   XCTestCore
+       1        160     160.0   Swift._DictionaryStorage<Foundation.UUID, Dyld.BPList.UnsafeRawDictionary>  Swift   libswiftCore.dylib
+       1        160     160.0   Swift._DictionaryStorage<Swift.String, Dyld.BPList.UnsafeRawDictionary>  Swift   libswiftCore.dylib
+       1        160     160.0   UIRemoteControlEvent                              ObjC    UIKitCore
+       1        160     160.0   _UIAssetManager                                   ObjC    UIKitCore
+       1        160     160.0   _UISceneSafeAreaEdgeInsetConcreteResolver         ObjC    UIKitCore
+       1        160     160.0   malloc in -[_LSDatabase _init]                    C       CoreServices
+       1        160     160.0   malloc in GetTable()                              C       CoreText
+       1        160     160.0   malloc in __swift_allocate_value_buffer           C       UIKitCore
+       1        160     160.0   malloc in swift_getForeignTypeMetadata            C       libswiftCore.dylib
+       3        144      48.0   BSSettings                                        ObjC    BaseBoard
+       3        144      48.0   CFNotificationCenter                              CFType  CoreFoundation
+       3        144      48.0   _NSSwiftLocale                                    Swift   Foundation
+       3        144      48.0   __NSLocalizedString                               ObjC    Foundation
+       3        144      48.0   cacheStrike                                       C++     libFontParser.dylib
+       3        144      48.0   calloc in map_images_nolock                       C       libobjc.A.dylib
+       3        144      48.0   malloc in _LSGetSession(LSSessionKey)             C       CoreServices
+       3        144      48.0   malloc in cache_create                            C       libcache.dylib
+       3        144      48.0   std::__shared_ptr_pointer<MCacheData*, std::shared_ptr<MCacheData>::__shared_ptr_default_delete<MCacheData, MCacheData>>  C++     libFontParser.dylib
+       1        144     144.0   Foundation.LockedState<Foundation.TimeZoneCache.State>.(_Buffer in $181513ee0)<>  Swift   Foundation
+       1        144     144.0   Swift._ContiguousArrayStorage<TaskRunnerTests.PerfReport.Dealloc>  Swift   libswiftCore.dylib
+       1        144     144.0   Swift._DictionaryStorage<Swift.String, Foundation._LocaleProtocol & Swift.AnyObject>  Swift   libswiftCore.dylib
+       1        144     144.0   Swift._DictionaryStorage<Swift.String, Foundation._TimeZoneProtocol & Swift.AnyObject>  Swift   libswiftCore.dylib
+       1        144     144.0   SwiftUI.(TypedElement in $1dbb9b854)<SwiftUI.EnvironmentPropertyKey<(extension in SwiftUI):SwiftUI.EnvironmentValues.(AssetCatalogConfigurationKey in $1dbb8c248)>>  Swift   SwiftUI
+       1        144     144.0   UIEvent                                           ObjC    UIKitCore
+       1        144     144.0   XCTRunnerIDESession                               ObjC    XCTestCore
+       1        144     144.0   _UIButtonBarItemGroupLayout                       ObjC    UIKitCore
+       1        144     144.0   calloc in swift_getObjCClassMetadata              C       libswiftCore.dylib
+       1        144     144.0   malloc in objc_object::sidetable_addExtraRC_nolock(unsigned long)  C++     libobjc.A.dylib
+       1        144     144.0   malloc in std::vector<CSCppSegmentRange>::__init_with_size[abi:ne200100]<CSCppSegmentRange*, CSCppSegmentRange*>(CSCppSegmentRange*, CSCppSegmentRange*, unsigned long)  C++     CoreSymbolication
+       8        128      16.0   calloc in _IOHIDServiceClientCacheProperties      C       IOKit
+       4        128      32.0   NSISEngine._variablesObservations (struct NSISObjectTable)  C       CoreAutoLayout
+       4        128      32.0   _UITextAttributeDefaults                          ObjC    UIKitCore
+       4        128      32.0   malloc in CFCharacterSetCreateWithBitmapRepresentation  C       CoreFoundation
+       4        128      32.0   malloc in CGPropertiesCreate                      C       CoreGraphics
+       4        128      32.0   malloc in __CFBasicHashRehash                     C       Foundation
+       4        128      32.0   malloc in swift_getTypeName                       C       libswiftCore.dylib
+       3        128      42.7   malloc in TScalerStrike::TScalerStrike(TFont const&, TVariationsRef, TStrikeTransform const&)  C++     libFontParser.dylib
+       3        128      42.7   malloc in _CFXNotificationRegistrarAddName        C       CoreFoundation
+       2        128      64.0   BSProcessHandle                                   ObjC    BaseBoard
+       2        128      64.0   BSStackFrameInfo                                  ObjC    BaseBoard
+       2        128      64.0   BSXPCServiceConnectionPeer                        ObjC    BoardServices
+       2        128      64.0   BSXPCServiceConnectionRootClientContext           ObjC    BoardServices
+       2        128      64.0   CGColorTransformBase                              CFType  CoreGraphics
+       2        128      64.0   MTRecipeMaterialSettings                          ObjC    CoreMaterial
+       2        128      64.0   NSAutoreleasePool                                 ObjC    Foundation
+       2        128      64.0   NSConcretePointerFunctions                        ObjC    Foundation
+       2        128      64.0   NSError                                           ObjC    Foundation
+       2        128      64.0   NSUserDefaults                                    ObjC    CoreFoundation
+       2        128      64.0   RBSAssertionIdentifier                            ObjC    RunningBoardServices
+       2        128      64.0   RBSTarget                                         ObjC    RunningBoardServices
+       2        128      64.0   SharedCache.Impl                                  Swift   Dyld
+       2        128      64.0   Swift.KeyPath<TaskRunner.TaskRecord, Swift.String>  Swift   libswiftCore.dylib
+       2        128      64.0   UIActivityContinuationManager                     ObjC    UIKitCore
+       2        128      64.0   UIDeviceWhiteColor                                ObjC    UIKitCore
+       2        128      64.0   UISApplicationSupportDisplayEdgeInsetsWrapper     ObjC    UIKitServices
+       2        128      64.0   UISDisplayContext                                 ObjC    UIKitServices
+       2        128      64.0   _UIBlurEffectCoreMaterialImpl                     ObjC    UIKitCore
+       2        128      64.0   _UIButtonBarLayoutMetrics                         ObjC    UIKitCore
+       2        128      64.0   _UIVisualEffectEnvironment                        ObjC    UIKitCore
+       2        128      64.0   malloc in TBaseFont::AcquireBMPDataCache() const  C++     CoreText
+       2        128      64.0   malloc in _UIUpdateInputSetReadyForModelTimeCombine  C       UIKitCore
+       2        128      64.0   malloc in google::protobuf::internal::OnShutdownRun(void (*)(void const*), void const*)  C++     MLAssetIO
+       2        128      64.0   malloc in google::protobuf::internal::OnShutdownRun(void (*)(void const*), void const*)  C++     CoreML
+       2        128      64.0   xpc_uuid_t                                        ObjC    libxpc.dylib
+       1        128     128.0   CUIRenditionKey                                   ObjC    CoreUI
+       1        128     128.0   DTXFileDescriptorTransport                        ObjC    DTXConnectionServices
+       1        128     128.0   IOMIGMachPort                                     CFType  IOKit
+       1        128     128.0   NSISLinearExpression                              ObjC    CoreAutoLayout
+       1        128     128.0   Swift._DictionaryStorage<Foundation.Locale.IdentifierType, Swift.String>  Swift   libswiftCore.dylib
+       1        128     128.0   Swift._DictionaryStorage<Swift.Int, Foundation._TimeZoneProtocol & Swift.AnyObject>  Swift   libswiftCore.dylib
+       1        128     128.0   Swift._DictionaryStorage<Swift.String, Foundation._NSSwiftLocale>  Swift   libswiftCore.dylib
+       1        128     128.0   Swift._DictionaryStorage<SwiftUI.Solarium.EnablementIdiom, (SwiftUI.Solarium.EnablementLevel, SwiftUI.Solarium.EnablementCriteria)>  Swift   libswiftCore.dylib
+       1        128     128.0   SwiftUI.(TypedElement in $1dbb9b854)<SwiftUI.EnvironmentPropertyKey<SwiftUI.EnvironmentValues.(DefaultOpenURLActionKey in $1dbb747ec)>>  Swift   SwiftUI
+       1        128     128.0   UIGestureEnvironment                              ObjC    UIKitCore
+       1        128     128.0   XCTestDriver                                      ObjC    XCTestCore
+       1        128     128.0   _CTNativeGlyphStorage                             ObjC    CoreText
+       1        128     128.0   _CTSplicedFontKey                                 ObjC    CoreText
+       1        128     128.0   _NSStdIOFileHandle                                ObjC    Foundation
+       1        128     128.0   _UIEventDeferringManager                          ObjC    UIKitCore
+       1        128     128.0   _UIHIDTransformer                                 ObjC    UIKitCore
+       1        128     128.0   _UIHomeAffordanceSceneNotifier                    ObjC    UIKitCore
+       1        128     128.0   _UIPointerInteractionAssistant                    ObjC    UIKitCore
+       1        128     128.0   _UIScrollEdgeEffectViewInteraction                ObjC    UIKitCore
+       1        128     128.0   _UIUpdateHIDInput                                 ObjC    UIKitCore
+       1        128     128.0   calloc in color_space_state_create_device_cmyk    C       CoreGraphics
+       1        128     128.0   calloc in color_space_state_create_device_gray    C       CoreGraphics
+       1        128     128.0   calloc in color_space_state_create_device_rgb     C       CoreGraphics
+       7        112      16.0   malloc in TFont::GetVariationValues(unsigned long*) const  C++     CoreText
+       2        112      56.0   malloc in _NSNewValue                             C       Foundation
+       2        112      56.0   malloc in std::basic_string<char>::basic_string[abi:ne200100]<0>(char const*)  C++     CoreSymbolication
+       1        112     112.0   BKSAccelerometer                                  ObjC    BackBoardServices
+       1        112     112.0   BKSHIDEventDeliveryPolicyObserver                 ObjC    BackBoardServices
+       1        112     112.0   BSXPCServiceConnectionProxy<BKSHIDEventDeliveryManagerServerInterface>  ObjC    BoardServices
+       1        112     112.0   BSXPCServiceConnectionProxy<BKSHIDEventObserverServerInterface>  ObjC    BoardServices
+       1        112     112.0   BSXPCServiceConnectionProxy<FBSWorkspaceServiceClientInterface>  ObjC    BoardServices
+       1        112     112.0   CSCppSymbolOwnerTimeline                          C++     CoreSymbolication
+       1        112     112.0   CUICatalog                                        ObjC    CoreUI
+       1        112     112.0   IIOXPCClient                                      C++     ImageIO
+       1        112     112.0   IOHIDNotification                                 CFType  IOKit
+       1        112     112.0   NSKeyValueShareableObservationInfoKey             ObjC    Foundation
+       1        112     112.0   NSTempAttributeDictionary                         ObjC    UIFoundation
+       1        112     112.0   RBSProcessHandle                                  ObjC    RunningBoardServices
+       1        112     112.0   Snapshot.DecoderContext                           Swift   Dyld
+       1        112     112.0   Swift._DictionaryStorage<Swift.Int, Foundation._NSSwiftTimeZone>  Swift   libswiftCore.dylib
+       1        112     112.0   UIBarButtonItemGroup                              ObjC    UIKitCore
+       1        112     112.0   UIMutableApplicationSceneClientSettings           ObjC    UIKitCore
+       1        112     112.0   _CFXPreferences                                   ObjC    CoreFoundation
+       1        112     112.0   _LSDefaults                                       ObjC    CoreServices
+       1        112     112.0   _NSActivityAssertion                              ObjC    Foundation
+       1        112     112.0   _UIBarInsertLayoutData                            ObjC    UIKitCore
+       1        112     112.0   _UIButtonConfigurationStyleBehaviors              ObjC    UIKitCore
+       1        112     112.0   _UIEventDeferringOwnershipToken                   ObjC    UIKitCore
+       1        112     112.0   _UISystemAppearanceManager                        ObjC    UIKitCore
+       1        112     112.0   _UIUpdateTarget                                   ObjC    UIKitCore
+       1        112     112.0   calloc in +[NSMethodSignature signatureWithObjCTypes:]  C       CoreFoundation
+       1        112     112.0   calloc in CGFontDBCreate                          C       CoreGraphics
+       1        112     112.0   calloc in computeReturnFrameExtent                C       CoreFoundation
+       1        112     112.0   malloc in CreatePass_ChunkyToPlanarWithCGColorConversionInfo  C       vImage
+       1        112     112.0   malloc in CreatePass_PlanarToChunky               C       vImage
+       1        112     112.0   malloc in GetContextStack                         C       UIKitCore
+       1        112     112.0   malloc in LI_ils_create                           C       libsystem_info.dylib
+       1        112     112.0   malloc in TFileFragmentCache::AddValue(TFileFragmentReference*, timespec)  C++     libFontParser.dylib
+       1        112     112.0   malloc in __text_state_create_root_block_invoke   C       CoreGraphics
+       1        112     112.0   malloc in std::basic_string<char>::basic_string(std::basic_string<char> const&, unsigned long, unsigned long const&)  C++     libc++.1.dylib
+       6         96      16.0   CAFilter._attr (malloc)                           C       QuartzCore
+       6         96      16.0   calloc in _cfmp_record_intent_to_invalidate       C       CoreFoundation
+       3         96      32.0   XCTCapabilities                                   ObjC    XCTestSupport
+       3         96      32.0   XCTTestRunSessionProvider                         ObjC    XCTestCore
+       3         96      32.0   _BKSHIDCAContextEventDeferringToken               ObjC    BackBoardServices
+       3         96      32.0   _BKSHIDStringIdentifierEventDeferringToken        ObjC    BackBoardServices
+       3         96      32.0   _UILabelContent                                   ObjC    UIKitCore
+       3         96      32.0   malloc in ResolveCacheStrike(TStrikeDescription const&)  C       libFontParser.dylib
+       3         96      32.0   malloc in std::vector<TFont*>::__init_with_size[abi:fe200100]<TFont**, TFont**>(TFont**, TFont**, unsigned long)  C++     libFontParser.dylib
+       2         96      48.0   BKSHIDEventDisplay                                ObjC    BackBoardServices
+       2         96      48.0   BSServiceConnectionEndpoint                       ObjC    BoardServices
+       2         96      48.0   BSServiceInitiatingConnectionMultiplexer          ObjC    BoardServices
+       2         96      48.0   Closure context (unknown layout)                  Swift   <unknown>
+       2         96      48.0   DTXBlockCompressorLibCompression                  ObjC    DTXConnectionServices
+       2         96      48.0   Foundation.LockedState<Foundation._NSSwiftTimeZone.State>.(_Buffer in $181513ee0)<>  Swift   Foundation
+       2         96      48.0   Foundation.LockedState<Swift.Optional<Swift.AnyObject>>.(_Buffer in $181513ee0)<>  Swift   Foundation
+       2         96      48.0   Foundation.LockedState<Swift.Optional<__C.NSURL>>.(_Buffer in $181513ee0)<>  Swift   Foundation
+       2         96      48.0   NSBlockPredicate                                  ObjC    Foundation
+       2         96      48.0   NSHashTable.slice.personalityProps (struct NSSliceExternalPersonalityProperties)  C       Foundation
+       2         96      48.0   NSMapTable.keys.personalityProps (struct NSSliceExternalPersonalityProperties)  C       Foundation
+       2         96      48.0   NSMapTable.values.personalityProps (struct NSSliceExternalPersonalityProperties)  C       Foundation
+       2         96      48.0   NSNotificationCenter                              ObjC    Foundation
+       2         96      48.0   NSSet                                             ObjC    CoreFoundation
+       2         96      48.0   XCTRuntimeIssueDetectionPolicy                    ObjC    XCTestCore
+       2         96      48.0   XCTTagSelection                                   ObjC    XCTestCore
+       2         96      48.0   _CGFontCacheKey                                   ObjC    CoreText
+       2         96      48.0   _NSSwiftTimeZone                                  Swift   Foundation
+       2         96      48.0   _TimeZoneGMTICU                                   Swift   Foundation
+       2         96      48.0   _UIAssistantEntry                                 ObjC    UIKitCore
+       2         96      48.0   _UILabelStringContent                             ObjC    UIKitCore
+       2         96      48.0   _UIScrollPocketCollectorInteraction               ObjC    UIKitCore
+       2         96      48.0   _UISheetActiveDetent                              ObjC    UIKitCore
+       2         96      48.0   _UIWindowSceneTraitProvider                       ObjC    UIKitCore
+       2         96      48.0   calloc in create_private_data_with_variations     C       CoreGraphics
+       2         96      48.0   calloc in swift::_getWitnessTable(swift::TargetProtocolConformanceDescriptor<swift::InProcess> const*, swift::TargetMetadata<swift::InProcess> const*, void const* const*)  C++     libswiftCore.dylib
+       2         96      48.0   icu::SharedCalendar                               C++     libicucore.A.dylib
+       2         96      48.0   icu::UVector                                      C++     libicucore.A.dylib
+       2         96      48.0   malloc in availabilityStateForServiceDomain(_LSDServiceDomain*)  C       CoreServices
+       2         96      48.0   malloc in colorsync_transform_data_key_retain     C       CoreGraphics
+       2         96      48.0   malloc in invocation function for block in CEM::SingletonResourceManager<std::basic_string<char>, CEM::ReadOnlyFile<unsigned char>>::getResource(std::basic_string<char> const&, CEM::ReadOnlyFile<unsigned char>* () block_pointer)  C++     CoreEmoji
+       2         96      48.0   malloc in swift_task_localValuePushImpl(swift::HeapObject const*, swift::OpaqueValue*, swift::TargetMetadata<swift::InProcess> const*)  C++     libswift_Concurrency.dylib
+       1         96      96.0   AccessibilitySupportOverrides                     ObjC    libAccessibility.dylib
+       1         96      96.0   BKSHIDEventObserver                               ObjC    BackBoardServices
+       1         96      96.0   BSRBSService                                      ObjC    BoardServices
+       1         96      96.0   CUIRuntimeStatistics                              ObjC    CoreUI
+       1         96      96.0   ColorSyncCMM                                      CFType  ColorSync
+       1         96      96.0   DTXMessageParser                                  ObjC    DTXConnectionServices
+       1         96      96.0   FBSCAContextSceneLayer                            ObjC    FrontBoardServices
+       1         96      96.0   FBSWorkspace                                      ObjC    FrontBoardServices
+       1         96      96.0   Foundation.LockedState<Foundation._NSSwiftProcessInfo.State>.(_Buffer in $181513ee0)<>  Swift   Foundation
+       1         96      96.0   NSSharedKeySet                                    ObjC    CoreFoundation
+       1         96      96.0   PerfReport                                        Swift   TaskRunnerTests
+       1         96      96.0   RBSEmbeddedAppProcessIdentity                     ObjC    RunningBoardServices
+       1         96      96.0   Snapshot.Impl                                     Swift   Dyld
+       1         96      96.0   Swift.AsyncStream<@Sendable () async -> ()>._Storage<>  Swift   libswift_Concurrency.dylib
+       1         96      96.0   SwiftUI.(TypedElement in $1dbb9b854)<SwiftUI.EnvironmentPropertyKey<(extension in SwiftUI):SwiftUI.EnvironmentValues.(__Key__interfaceIdiom in $1dbba1fe0)>>  Swift   SwiftUI
+       1         96      96.0   SwiftUI.(TypedElement in $1dbb9b854)<SwiftUI.EnvironmentPropertyKey<SwiftUI.(HasSystemOpenURLActionKey in $1dbb74810)>>  Swift   SwiftUI
+       1         96      96.0   Testing.Locked<Swift.Dictionary<Testing.Backtrace.(_ErrorMappingCacheKey in $107fa6814), Testing.Backtrace.(_ErrorMappingCacheEntry in $107fa6838)>>.(_Storage in $107fa685c)<>  Swift   Testing
+       1         96      96.0   Testing.Locked<Swift.Optional<@convention(c) @Sendable (Swift.UnsafeMutableRawPointer) -> ()>>.(_Storage in $107fa685c)<>  Swift   Testing
+       1         96      96.0   Testing.Locked<Swift.Optional<@convention(c) @Sendable (Swift.UnsafeMutableRawPointer, Swift.UnsafeRawPointer, Swift.UnsafeRawPointer) -> ()>>.(_Storage in $107fa685c)<>  Swift   Testing
+       1         96      96.0   UIApplicationSceneTransitionContext               ObjC    UIKitCore
+       1         96      96.0   UIMainMenuSystem                                  ObjC    UIKitCore
+       1         96      96.0   UIMutableApplicationSceneSettings                 ObjC    UIKitCore
+       1         96      96.0   UISceneConfiguration                              ObjC    UIKitCore
+       1         96      96.0   UISceneSession                                    ObjC    UIKitCore
+       1         96      96.0   UIWindowSceneGeometry                             ObjC    UIKitCore
+       1         96      96.0   XCTestCaseSuite                                   ObjC    XCTestCore
+       1         96      96.0   _FBSCapturedSceneLayer                            ObjC    FrontBoardServices
+       1         96      96.0   _UIContextBinder                                  ObjC    UIKitCore
+       1         96      96.0   _UIEventDeferringDescriptor                       ObjC    UIKitCore
+       1         96      96.0   _UITextAttributeDefaultCategories                 ObjC    UIKitCore
+       1         96      96.0   _UIViewControllerTransitionConductor              ObjC    UIKitCore
+       1         96      96.0   _UIVisualEffectDescriptor                         ObjC    UIKitCore
+       1         96      96.0   calloc in __si_module_static_file_block_invoke    C       libsystem_info.dylib
+       1         96      96.0   icu::InitialTimeZoneRule                          C++     libicucore.A.dylib
+       1         96      96.0   icu::NumberingSystem                              C++     libicucore.A.dylib
+       1         96      96.0   malloc in GlobalSmallVector<loadImageCallback, 4u>::append(loadImageCallback const&)  C++     libobjc.A.dylib
+       1         96      96.0   malloc in TASCIIDataCache::InitC0Whitespace()     C++     CoreText
+       1         96      96.0   std::__shared_ptr_emplace<TCharStreamCFAttrString>  C++     CoreText
+       1         96      96.0   xpc_session_t                                     ObjC    libxpc.dylib
+       2         80      40.0   malloc in -[CABackdropLayer layerDidBecomeVisible:]  C       QuartzCore
+       2         80      40.0   malloc in CSCppFileMemory::map_file(int, unsigned long long, unsigned long)  C++     CoreSymbolication
+       2         80      40.0   malloc in CSCppMMapArchiveCache::_add_archive_wrapper_locked_no_kill(TMMapArchive*, ArchiveWrapper*)  C++     CoreSymbolication
+       1         80      80.0   ArchiveWrapper                                    C++     CoreSymbolication
+       1         80      80.0   BSServiceMainRunLoopQueue                         ObjC    BoardServices
+       1         80      80.0   CADynamicFrameRateSource._impl (struct DynamicFrameRateSource)  C       QuartzCore
+       1         80      80.0   GlassMaterialProvider.Pocket.Storage              Swift   DesignLibrary
+       1         80      80.0   NSConcreteData (Bytes Storage)                    C       Foundation
+       1         80      80.0   NSThread                                          ObjC    Foundation
+       1         80      80.0   RBSProcessBundle                                  ObjC    RunningBoardServices
+       1         80      80.0   ScrollPocketContainerModel                        Swift   UIKitCore
+       1         80      80.0   Swift.ManagedBuffer<UIIntelligenceSupport.IntelligenceSupportAgentXPCConnection.State, __C.os_unfair_lock_s>  Swift   libswiftCore.dylib
+       1         80      80.0   Swift._ContiguousArrayStorage<Swift.String.Index>  Swift   libswiftCore.dylib
+       1         80      80.0   TIPreferencesController                           ObjC    TextInput
+       1         80      80.0   UICABackdropLayer                                 ObjC    UIKitCore
+       1         80      80.0   UISMutableApplicationInitializationContext        ObjC    UIKitServices
+       1         80      80.0   UIStatusBarManager                                ObjC    UIKitCore
+       1         80      80.0   XCTestObservationCenter                           ObjC    XCTestCore
+       1         80      80.0   _CFXPreferencesHandle                             ObjC    CoreFoundation
+       1         80      80.0   _NSMainThread                                     ObjC    Foundation
+       1         80      80.0   _NSSwiftProcessInfo                               Swift   Foundation
+       1         80      80.0   _UIBoundingPathBitmap                             ObjC    UIKitCore
+       1         80      80.0   _UIFontDescriptorCacheKey                         ObjC    UIFoundation
+       1         80      80.0   _UIMenuBuilder.Analysis.Bookkeeping               Swift   UIKitCore
+       1         80      80.0   _UISceneInterfaceProtectionClientComponent        ObjC    UIKitCore
+       1         80      80.0   _UISceneUserActivityManager                       ObjC    UIKitCore
+       1         80      80.0   _UITraitTokenSet                                  ObjC    UIKitCore
+       1         80      80.0   __NSBundleTables                                  ObjC    Foundation
+       1         80      80.0   calloc in ConformanceState::cacheResult(swift::TargetMetadata<swift::InProcess> const*, swift::TargetProtocolDescriptor<swift::InProcess> const*, (anonymous namespace)::ConformanceLookupResult, unsigned long)  C++     libswiftCore.dylib
+       1         80      80.0   calloc in swift_getExistentialTypeMetadata        C       libswiftCore.dylib
+       1         80      80.0   malloc in icu::UVector::UVector(void (*)(void*), signed char (*)(UElement, UElement), int, UErrorCode&)  C++     libicucore.A.dylib
+       1         80      80.0   realloc in _qfqp2ensure_buffer_stack              C       Foundation
+       4         64      16.0   NSArray.cow (struct __cow_state_t)                C       CoreFoundation
+       4         64      16.0   NSOrderedSet.cow (struct __cow_state_t)           C       CoreFoundation
+       2         64      32.0   (extension in UIKit):__C._UITypedStorage.(TypedValue in $186d3fc2c)<Swift.Optional<UIKit._UICornerProvider>>  Swift   UIKitCore
+       2         64      32.0   CADisplay                                         ObjC    QuartzCore
+       2         64      32.0   CTFeatureSetting                                  ObjC    CoreText
+       2         64      32.0   NSHashTable.slice.acquisitionProps (struct NSSliceExternalAcquisitionProperties)  C       Foundation
+       2         64      32.0   NSMapTable.keys.acquisitionProps (struct NSSliceExternalAcquisitionProperties)  C       Foundation
+       2         64      32.0   NSMapTable.values.acquisitionProps (struct NSSliceExternalAcquisitionProperties)  C       Foundation
+       2         64      32.0   UIBlurEffect                                      ObjC    UIKitCore
+       2         64      32.0   UIDeferredMenuElementProvider                     ObjC    UIKitCore
+       2         64      32.0   XCTTelemetryLogger                                ObjC    XCTestCore
+       2         64      32.0   _SwiftURL.ResourceInfo                            Swift   Foundation
+       2         64      32.0   _UIScrollPocketInteraction                        ObjC    UIKitCore
+       2         64      32.0   _UISelectorDictionary                             ObjC    UIKitCore
+       2         64      32.0   _UITraitOverrides._childTraitCollectionTransforms (vector<_UIIdentifiedChildTraitCollectionTransform>)  C++     UIKitCore
+       2         64      32.0   _XCTTestIdentifierSet_Set                         ObjC    XCTestCore
+       2         64      32.0   _XCTTestIdentifier_Class                          ObjC    XCTestCore
+       2         64      32.0   _XCTTestIdentifier_SingleContainer                ObjC    XCTestCore
+       2         64      32.0   __NSOrderedSetArrayProxy                          ObjC    CoreFoundation
+       2         64      32.0   calloc in CGGStackCreateWithGState                C       CoreGraphics
+       2         64      32.0   calloc in LI_get_thread_info                      C       libsystem_info.dylib
+       2         64      32.0   calloc in si_module_config_modules_for_category   C       libsystem_info.dylib
+       2         64      32.0   malloc in CFRunLoopPerformBlock                   C       CoreFoundation
+       2         64      32.0   malloc in CGColorTransformBaseAcquire             C       CoreGraphics
+       2         64      32.0   malloc in NSCreateMapTableWithZone                C       Foundation
+       2         64      32.0   malloc in TAttributes::operator=(TAttributes const&)  C++     CoreText
+       2         64      32.0   malloc in ripc_Initialize                         C       CoreGraphics
+       1         64      64.0   BKSHIDEventDeferringRule                          ObjC    BackBoardServices
+       1         64      64.0   BLSBacklightFBSSceneEnvironment                   ObjC    BacklightServices
+       1         64      64.0   BSCornerRadiusConfiguration                       ObjC    BaseBoard
+       1         64      64.0   CAHostingToken                                    ObjC    QuartzCore
+       1         64      64.0   DTXProxyChannel                                   ObjC    DTXConnectionServices
+       1         64      64.0   FBSWorkspaceScenesClientIdentifier                ObjC    FrontBoardServices
+       1         64      64.0   Foundation.LockedState<Foundation.LocaleCache.State>.(_Buffer in $181513ee0)<>  Swift   Foundation
+       1         64      64.0   Foundation.LockedState<Foundation._NSSwiftProcessInfo.GlobalState>.(_Buffer in $181513ee0)<>  Swift   Foundation
+       1         64      64.0   Foundation.LockedState<Foundation._ProcessInfo.State>.(_Buffer in $181513ee0)<>  Swift   Foundation
+       1         64      64.0   IntelligenceCollectionListener                    Swift   UIIntelligenceSupport
+       1         64      64.0   MTVisualStyleSet                                  ObjC    CoreMaterial
+       1         64      64.0   MXMUnitCycle                                      ObjC    MetricMeasurement
+       1         64      64.0   MXMUnitInstruction                                ObjC    MetricMeasurement
+       1         64      64.0   MXMUnitMemory                                     ObjC    MetricMeasurement
+       1         64      64.0   NSKeyValueContainerClass                          ObjC    Foundation
+       1         64      64.0   NSKeyValueObservance                              ObjC    Foundation
+       1         64      64.0   NSKeyValueShareableObservanceKey                  ObjC    Foundation
+       1         64      64.0   NSKeyValueUnnestedProperty                        ObjC    Foundation
+       1         64      64.0   NSShadow                                          ObjC    UIFoundation
+       1         64      64.0   NSUnitDuration                                    ObjC    Foundation
+       1         64      64.0   RBSService                                        ObjC    RunningBoardServices
+       1         64      64.0   Swift.KeyPath<TaskRunner.TaskRecord, Swift.Int>   Swift   libswiftCore.dylib
+       1         64      64.0   Swift.TaskLocal<Swift.Optional<XCTestCore.(ErrorTracker in _4641E344ACA55A25D2B1EC985574C54D)>>  Swift   libswift_Concurrency.dylib
+       1         64      64.0   Swift._ContiguousArrayStorage<Foundation.Data>    Swift   libswiftCore.dylib
+       1         64      64.0   Swift._ContiguousArrayStorage<Swift.Array<Swift.UInt8>>  Swift   libswiftCore.dylib
+       1         64      64.0   UIDevice                                          ObjC    UIKitCore
+       1         64      64.0   UIEventDispatcher                                 ObjC    UIKitCore
+       1         64      64.0   UIGestureDelayedEventComponentDispatcher          ObjC    UIKitCore
+       1         64      64.0   UIKBLocalAuthenticationObserver                   ObjC    UIKitCore
+       1         64      64.0   UINavigationContentAdjustments                    ObjC    UIKitCore
+       1         64      64.0   UISApplicationStateClient                         ObjC    UIKitServices
+       1         64      64.0   UISDisplaySingleRectShape                         ObjC    UIKitServices
+       1         64      64.0   UMUserManager                                     ObjC    UserManagement
+       1         64      64.0   XCTExecutionWorker                                ObjC    XCTestCore
+       1         64      64.0   XCTRunnerDaemonSession                            ObjC    XCTestCore
+       1         64      64.0   XCTTestSelection                                  ObjC    XCTestCore
+       1         64      64.0   _DYSharedCache                                    ObjC    Dyld
+       1         64      64.0   _UIBacklightEnvironment                           ObjC    UIKitCore
+       1         64      64.0   _UIComplexBoundingPath                            ObjC    UIKitCore
+       1         64      64.0   _UIContentSizeCategoryPreferenceSystem            ObjC    UIKitCore
+       1         64      64.0   _UIEventBus                                       ObjC    UIKitCore
+       1         64      64.0   _UIEventDeferringRecord                           ObjC    UIKitCore
+       1         64      64.0   _UIFocusContainerGuideImpl                        ObjC    UIKitCore
+       1         64      64.0   _UIFontNameCacheKey                               ObjC    UIFoundation
+       1         64      64.0   _UIKeyWindowSceneObserver                         ObjC    UIKitCore
+       1         64      64.0   _UIKeyWindowSceneStack                            ObjC    UIKitCore
+       1         64      64.0   _UIMenuBuilder                                    ObjC    UIKitCore
+       1         64      64.0   _UINavigationBarItemStack                         ObjC    UIKitCore
+       1         64      64.0   _UINavigationBarItemStackEntry                    ObjC    UIKitCore
+       1         64      64.0   _UISceneLayoutPreferencesController               ObjC    UIKitCore
+       1         64      64.0   _UISceneRenderingEnvironmentClientComponent       ObjC    UIKitCore
+       1         64      64.0   _UIScrollPocketRegistrationInteraction            ObjC    UIKitCore
+       1         64      64.0   _UIStatisticsScalar                               ObjC    UIKitCore
+       1         64      64.0   _UIViewFittingSizeTargetInfo                      ObjC    UIKitCore
+       1         64      64.0   calloc in CGFontCacheCreate                       C       CoreGraphics
+       1         64      64.0   calloc in cg_font_library_link_symbol             C       CoreGraphics
+       1         64      64.0   icu::UnifiedCache                                 C++     libicucore.A.dylib
+       1         64      64.0   malloc in LaunchServices::DatabaseContext::getPerThreadStateReference()  C++     CoreServices
+       1         64      64.0   malloc in TFontFeatureSettingList::Emplace(TCFRef<__CFArray const*>&&)  C++     CoreText
+       1         64      64.0   malloc in __InitializeURLAllowedCharacterSets_block_invoke  C       CoreFoundation
+       1         64      64.0   malloc in __device_state_create_root_block_invoke  C       CoreGraphics
+       1         64      64.0   malloc in __stroke_state_create_root_block_invoke  C       CoreGraphics
+       1         64      64.0   malloc in swift::StableAddressConcurrentReadableHashMap<(anonymous namespace)::FunctionCacheEntry, swift::TaggedMetadataAllocator<(unsigned short)3>, swift::LazyMutex>::getOrInsert<(anonymous namespace)::FunctionCacheEntry::Key>((anonymous namespace)::FunctionCacheEntry::Key)  C++     libswiftCore.dylib
+       3         48      16.0   malloc in TConcreteFontScaler::GetVariationValues(unsigned long) const  C++     libFontParser.dylib
+       2         48      24.0   malloc in CFBundleGetMainBundle                   C       CoreFoundation
+       1         48      48.0   AppDelegate                                       Swift   TaskRunner.debug.dylib
+       1         48      48.0   BKSHIDEventDeferringPredicate                     ObjC    BackBoardServices
+       1         48      48.0   BKSHIDEventDeferringTarget                        ObjC    BackBoardServices
+       1         48      48.0   BKSHIDEventDeliveryPolicy                         ObjC    BackBoardServices
+       1         48      48.0   BKSMutableHIDEventKeyCommandsRegistration         ObjC    BackBoardServices
+       1         48      48.0   BLSBacklightFBSSceneEnvironmentDiffAction         ObjC    BacklightServices
+       1         48      48.0   BSCanonicalOrientationMapResolver                 ObjC    BaseBoard
+       1         48      48.0   BSMachServiceAliases                              ObjC    BaseBoard
+       1         48      48.0   BSServiceCompoundQueue                            ObjC    BoardServices
+       1         48      48.0   BSServiceQuality                                  ObjC    BoardServices
+       1         48      48.0   BSServicesConfiguration                           ObjC    BoardServices
+       1         48      48.0   CAMediaTimingFunctionBuiltin                      ObjC    QuartzCore
+       1         48      48.0   CUICommonAssetStorage._keyfmt (struct _renditionkeyfmt)  C       CoreUI
+       1         48      48.0   CUINamedRenditionInfo._keyFormat (struct _renditionkeyfmt)  C       CoreUI
+       1         48      48.0   FBSSceneClientIdentity                            ObjC    FrontBoardServices
+       1         48      48.0   FBSSceneDefinition                                ObjC    FrontBoardServices
+       1         48      48.0   FBSSceneHostHandle                                ObjC    FrontBoardServices
+       1         48      48.0   FBSSceneIdentity                                  ObjC    FrontBoardServices
+       1         48      48.0   FBSWorkspaceCoupler                               ObjC    FrontBoardServices
+       1         48      48.0   FSNode                                            ObjC    CoreServices
+       1         48      48.0   Foundation.LockedState<Foundation._TimeZoneICU.State>.(_Buffer in $181513ee0)<>  Swift   Foundation
+       1         48      48.0   Foundation.LockedState<Swift.Dictionary<Foundation.Calendar.Identifier, Foundation._CalendarProtocol & Swift.AnyObject>>.(_Buffer in $181513ee0)<>  Swift   Foundation
+       1         48      48.0   Foundation.LockedState<Swift.Optional<Foundation._CalendarProtocol & Swift.AnyObject>>.(_Buffer in $181513ee0)<>  Swift   Foundation
+       1         48      48.0   Foundation.LockedState<Swift.Optional<Foundation._LocaleProtocol & Swift.AnyObject>>.(_Buffer in $181513ee0)<>  Swift   Foundation
+       1         48      48.0   Foundation.LockedState<Swift.Optional<Foundation._NSSwiftLocale>>.(_Buffer in $181513ee0)<>  Swift   Foundation
+       1         48      48.0   Foundation.LockedState<Swift.Optional<Swift.String>>.(_Buffer in $181513ee0)<>  Swift   Foundation
+       1         48      48.0   IntelligenceSupportAgentXPCConnection             Swift   UIIntelligenceSupport
+       1         48      48.0   MaterialBackdropContext                           Swift   UIKitCore
+       1         48      48.0   MaterialBackdropProxy.Storage                     Swift   SwiftUICore
+       1         48      48.0   NSFileManager                                     ObjC    Foundation
+       1         48      48.0   NSKeyValueObservationInfo                         ObjC    Foundation
+       1         48      48.0   NSMethodSignature._typeString (char[])            C       CoreFoundation
+       1         48      48.0   NSSelfExpression                                  ObjC    Foundation
+       1         48      48.0   OS_xpc_mach_send                                  ObjC    libxpc.dylib
+       1         48      48.0   PerfDeliberateCycle                               Swift   TaskRunnerTests
+       1         48      48.0   RBSProcessIdentifier                              ObjC    RunningBoardServices
+       1         48      48.0   RBSProcessInstance                                ObjC    RunningBoardServices
+       1         48      48.0   RBSWorkloop                                       ObjC    RunningBoardServices
+       1         48      48.0   SBSHomeScreenIconStyleConfiguration               ObjC    SpringBoardServices
+       1         48      48.0   SharedCache.ProcessRecord                         Swift   Dyld
+       1         48      48.0   Swift.AsyncStream<@Sendable () async -> ()>._Context<>  Swift   libswift_Concurrency.dylib
+       1         48      48.0   Swift.ManagedBuffer<Foundation.Calendar, __C.os_unfair_lock_s>  Swift   libswiftCore.dylib
+       1         48      48.0   Swift.ManagedBuffer<Swift.Optional<__C.XCTSwiftErrorObservationResult>, __C.os_unfair_lock_s>  Swift   libswiftCore.dylib
+       1         48      48.0   Swift.ManagedBuffer<UIIntelligenceSupport.IntelligenceCollectionCoordinator.(State in $24fcd3064), __C.os_unfair_lock_s>  Swift   libswiftCore.dylib
+       1         48      48.0   Swift._ContiguousArrayStorage<Swift.UnsafeContinuation<Swift.Optional<@Sendable () async -> ()>, Swift.Never>>  Swift   libswiftCore.dylib
+       1         48      48.0   Swift._DequeBuffer<()>                            Swift   libswift_Concurrency.dylib
+       1         48      48.0   TFileFragmentCache                                C++     libFontParser.dylib
+       1         48      48.0   UIAlertControllerStackManager                     ObjC    UIKitCore
+       1         48      48.0   UIGestureGraph                                    ObjC    UIKitCore
+       1         48      48.0   UIKeyboardVisualModeManager                       ObjC    UIKitCore
+       1         48      48.0   UIPlaceholderColor                                ObjC    UIKitCore
+       1         48      48.0   UISApplicationState                               ObjC    UIKitServices
+       1         48      48.0   UISceneActivationConditions                       ObjC    UIKitCore
+       1         48      48.0   UITextEffectsHostingInfo                          ObjC    UIKitCore
+       1         48      48.0   UITintColor                                       ObjC    UIKitCore
+       1         48      48.0   XCTAggregateSuiteRunStatistics                    ObjC    XCTestCore
+       1         48      48.0   XCTAttachmentManager                              ObjC    XCTestCore
+       1         48      48.0   XCTBlockingQueue                                  ObjC    XCTestCore
+       1         48      48.0   XCTDefaultDebugLogHandler                         ObjC    XCTestCore
+       1         48      48.0   XCTRepetitionPolicy                               ObjC    XCTestCore
+       1         48      48.0   XCTReportingSession                               ObjC    XCTestCore
+       1         48      48.0   XCTScreenCapturePolicy                            ObjC    XCTestCore
+       1         48      48.0   XCTSwiftErrorObservationResult                    ObjC    XCTestCore
+       1         48      48.0   XCTTestRunSession                                 ObjC    XCTestCore
+       1         48      48.0   XCTWaiterManager                                  ObjC    XCTestCore
+       1         48      48.0   XCTestCaseRunConfiguration                        ObjC    XCTestCore
+       1         48      48.0   XCTestMisuseObserver                              ObjC    XCTestCore
+       1         48      48.0   XPCRelaunchNotificationHandler                    Swift   UIIntelligenceSupport
+       1         48      48.0   _CSStore2DataContainer                            ObjC    CoreServicesStore
+       1         48      48.0   _CUISubrangeData                                  ObjC    CoreUI
+       1         48      48.0   _DYSnapshot                                       ObjC    Dyld
+       1         48      48.0   _LSDServiceDomain                                 ObjC    CoreServices
+       1         48      48.0   _ProcessInfo                                      Swift   Foundation
+       1         48      48.0   _RBSExpirationWarningClient                       ObjC    RunningBoardServices
+       1         48      48.0   _StringBreadcrumbs                                Swift   libswiftCore.dylib
+       1         48      48.0   _TimeZoneICU                                      Swift   Foundation
+       1         48      48.0   _UIActiveViewServiceSessionTracker                ObjC    UIKitCore
+       1         48      48.0   _UIAfterCACommitQueue                             ObjC    UIKitCore
+       1         48      48.0   _UIApplicationConfigurationLoader                 ObjC    UIKitCore
+       1         48      48.0   _UIApplicationIntelligenceSupport                 ObjC    UIKitCore
+       1         48      48.0   _UIApplicationSceneKeyboardClientComponent        ObjC    UIKitCore
+       1         48      48.0   _UIBannerManager                                  ObjC    UIKitCore
+       1         48      48.0   _UIDefaultCommands                                ObjC    UIKitCore
+       1         48      48.0   _UIDeviceInitialDeviceConfigurationLoader         ObjC    UIKitCore
+       1         48      48.0   _UIEditMenuSceneComponent                         ObjC    UIKitCore
+       1         48      48.0   _UIEventDeferringBehavior_iOS                     ObjC    UIKitCore
+       1         48      48.0   _UIFBSSceneSubstrate                              ObjC    UIKitCore
+       1         48      48.0   _UIFocusHardwareKeyboardObserver                  ObjC    UIKitCore
+       1         48      48.0   _UIHDRUsageCoordinator                            ObjC    UIKitCore
+       1         48      48.0   _UIHDRUsageCoordinatorSceneComponent              ObjC    UIKitCore
+       1         48      48.0   _UIHomeAffordanceClientSceneComponent             ObjC    UIKitCore
+       1         48      48.0   _UIImageViewStorage                               ObjC    UIKitCore
+       1         48      48.0   _UIKeyboardHIDEventOrderedDescriptorSet           ObjC    UIKitCore
+       1         48      48.0   _UIMenuLeafAlternate                              ObjC    UIKitCore
+       1         48      48.0   _UINavigationControllerVisualStyleIOS             ObjC    UIKitCore
+       1         48      48.0   _UIPresentationControllerDefaultVisualStyleProvider  ObjC    UIKitCore
+       1         48      48.0   _UIRemoteKeyboardsEventObserver                   ObjC    UIKitCore
+       1         48      48.0   _UIRenderingEnvironmentSceneComponent             ObjC    UIKitCore
+       1         48      48.0   _UISceneEventResponder                            ObjC    UIKitCore
+       1         48      48.0   _UISceneFocusSystemClientComponent                ObjC    UIKitCore
+       1         48      48.0   _UISceneLifecycleMultiplexer                      ObjC    UIKitCore
+       1         48      48.0   _UISceneMaskingClientComponent                    ObjC    UIKitCore
+       1         48      48.0   _UISceneOrientationClientComponent                ObjC    UIKitCore
+       1         48      48.0   _UISceneSafeAreaClientComponent                   ObjC    UIKitCore
+       1         48      48.0   _UISceneTransitioningClientComponent              ObjC    UIKitCore
+       1         48      48.0   _UISceneWindowingControlClientComponent           ObjC    UIKitCore
+       1         48      48.0   _UIScreenComplexBoundingPathUtilities             ObjC    UIKitCore
+       1         48      48.0   _UIScreenInitialDisplayConfigurationLoader        ObjC    UIKitCore
+       1         48      48.0   _UISheetPresentationControllerAppearance          ObjC    UIKitCore
+       1         48      48.0   _UISystemShellSceneHostingEnvironmentClientComponent  ObjC    UIKitCore
+       1         48      48.0   _UIWindowSceneCoordinateSpace                     ObjC    UIKitCore
+       1         48      48.0   _UIWindowSceneFBSSceneLifecycleMonitor            ObjC    UIKitCore
+       1         48      48.0   _UIWindowSceneStackRecord                         ObjC    UIKitCore
+       1         48      48.0   _XCTTestIdentifier_Array                          ObjC    XCTestCore
+       1         48      48.0   calloc in -[NSCFTimer initWithFireDate:interval:target:selector:userInfo:repeats:]  C       Foundation
+       1         48      48.0   calloc in schedulerModeScheduling                 C       UIKitCore
+       1         48      48.0   calloc in swift::LockingConcurrentMap<(anonymous namespace)::TupleCacheEntry, (anonymous namespace)::TupleCacheStorage>::getOrInsert<(anonymous namespace)::TupleCacheEntry::Key, swift::MetadataRequest&, swift::TargetValueWitnessTable<swift::InProcess> const*&>((anonymous namespace)::TupleCacheEntry::Key, swift::MetadataRequest&, swift::TargetValueWitnessTable<swift::InProcess> const*&)  C++     libswiftCore.dylib
+       1         48      48.0   calloc in swift_getForeignTypeMetadata            C       libswiftCore.dylib
+       1         48      48.0   icu::SharedNumberFormat                           C++     libicucore.A.dylib
+       1         48      48.0   malloc in CA::Context::did_connect()              C++     QuartzCore
+       1         48      48.0   malloc in CSCppMMapArchiveCache::_lookup_archive_wrapper_in_local_cache_locked(UUID const&, unsigned long, bool, unsigned long*, short*, short*, CSCppSymbolOwner*)  C++     CoreSymbolication
+       1         48      48.0   malloc in GetMissedRequests()                     C       CoreText
+       1         48      48.0   malloc in imp_implementationWithBlock             C       libobjc.A.dylib
+       1         48      48.0   malloc in invocation function for block in CEM::SingletonResourceManager<std::basic_string<char>, CEM::ReadOnlyFile<unsigned char>>::getCache()  C++     CoreEmoji
+       1         48      48.0   malloc in invocation function for block in _LSGetSessions()  C       CoreServices
+       1         48      48.0   malloc in invocation function for block in availabilityStateForServiceDomain(_LSDServiceDomain*)  C       CoreServices
+       1         48      48.0   malloc in objc::UnattachedCategories::addForClass(locstamped_category_t, objc_class*)  C++     libobjc.A.dylib
+       1         48      48.0   malloc in swift_getExistentialMetatypeMetadata    C       libswiftCore.dylib
+       1         48      48.0   malloc in symbol_owner_data_graveyard()           C       CoreSymbolication
+       1         48      48.0   malloc in typeStringRetain                        C       CoreFoundation
+       1         48      48.0   std::__shared_ptr_pointer<CEM::ReadOnlyFile<unsigned char>*, std::shared_ptr<CEM::ReadOnlyFile<unsigned char>>::__shared_ptr_default_delete<CEM::ReadOnlyFile<unsigned char>, CEM::ReadOnlyFile<unsigned char>>>  C++     CoreEmoji
+       2         32      16.0   NSSet.cow (struct __cow_state_t)                  C       CoreFoundation
+       2         32      16.0   malloc in LI_get_thread_info                      C       libsystem_info.dylib
+       1         32      32.0   BKSHIDEventDeferringEnvironment                   ObjC    BackBoardServices
+       1         32      32.0   BKSHIDEventDeferringSelectionPathIdentifier       ObjC    BackBoardServices
+       1         32      32.0   BKSHIDServiceConnectionFactory                    ObjC    BackBoardServices
+       1         32      32.0   BLSBacklightFBSSceneEnvironmentActionHandler      ObjC    BacklightServices
+       1         32      32.0   BLSBacklightSceneEnvironmentUpdater               ObjC    BacklightServices
+       1         32      32.0   CAContext                                         ObjC    QuartzCore
+       1         32      32.0   CADynamicFrameRateSource                          ObjC    QuartzCore
+       1         32      32.0   CASuspendNotification                             ObjC    QuartzCore
+       1         32      32.0   CFMainExecutor                                    Swift   libswift_Concurrency.dylib
+       1         32      32.0   CFTaskExecutor                                    Swift   libswift_Concurrency.dylib
+       1         32      32.0   CUIDesignLibraryCompositeCatalog                  ObjC    CoreUI
+       1         32      32.0   DTXMessageTransmitter                             ObjC    DTXConnectionServices
+       1         32      32.0   FBSPseudoSceneUpdater                             ObjC    FrontBoardServices
+       1         32      32.0   FontServicesDaemonManager                         ObjC    FontServices
+       1         32      32.0   IntelligenceCollectionCoordinator                 Swift   UIIntelligenceSupport
+       1         32      32.0   MTCoreMaterialDefaultPlatformConfiguration        ObjC    CoreMaterial
+       1         32      32.0   NSCFTimer                                         ObjC    Foundation
+       1         32      32.0   NSConcreteValue.typeInfo (malloc)                 C       Foundation
+       1         32      32.0   Swift.ManagedBuffer<(), __C.os_unfair_lock_s>     Swift   libswiftCore.dylib
+       1         32      32.0   SwiftTestingExecutionExtensionProvider            Swift   libXCTestSwiftSupport.dylib
+       1         32      32.0   TIActionWhenIdle                                  ObjC    TextInput
+       1         32      32.0   TaskEngine                                        Swift   TaskRunner.debug.dylib
+       1         32      32.0   UIApplicationSceneClientAgent                     ObjC    UIKitCore
+       1         32      32.0   UIApplicationSceneSpecification                   ObjC    UIKitCore
+       1         32      32.0   UIFontMetrics                                     ObjC    UIKitCore
+       1         32      32.0   UISDeviceContext                                  ObjC    UIKitServices
+       1         32      32.0   UISceneSystemProtectionManager                    ObjC    UIKitCore
+       1         32      32.0   UIScrollEdgeEffectStyle                           ObjC    UIKitCore
+       1         32      32.0   UITextFormattingCoordinator                       ObjC    UIKitCore
+       1         32      32.0   XCTReportingSessionConfiguration                  ObjC    XCTestCore
+       1         32      32.0   XCTRuntimeIssueDetectionManager                   ObjC    XCTestCore
+       1         32      32.0   XCTTelemetryObserver                              ObjC    XCTestCore
+       1         32      32.0   XCTVariationOptions                               ObjC    XCTestCore
+       1         32      32.0   XCTestLog                                         ObjC    XCTestCore
+       1         32      32.0   XPCSession                                        Swift   libswiftXPC.dylib
+       1         32      32.0   _BKSHIDEventDeferringRuleIdentity                 ObjC    BackBoardServices
+       1         32      32.0   _DTXProxy                                         ObjC    DTXConnectionServices
+       1         32      32.0   _NSFileManagerBridge                              Swift   Foundation
+       1         32      32.0   _NSKVODeallocSentinel                             ObjC    Foundation
+       1         32      32.0   _NSSwiftCalendar                                  Swift   Foundation
+       1         32      32.0   _NSTimerBlockTarget                               ObjC    Foundation
+       1         32      32.0   _NSUIKitTextGraphicsContext                       ObjC    UIFoundation
+       1         32      32.0   _UIApplicationDisplayConfigurationResolver        ObjC    UIKitCore
+       1         32      32.0   _UIApplicationIntelligenceCollector               Swift   UIKitCore
+       1         32      32.0   _UIBacklightUISceneEnvironmentActionHandler       ObjC    UIKitCore
+       1         32      32.0   _UIBacklightUISceneEnvironmentDiffAction          ObjC    UIKitCore
+       1         32      32.0   _UIEventDeferringEnvironmentsContainer            ObjC    UIKitCore
+       1         32      32.0   _UIFocusBehavior_IOS                              ObjC    UIKitCore
+       1         32      32.0   _UIGameControllerWindowDelegate                   ObjC    UIKitCore
+       1         32      32.0   _UIHDRUsageCoordinatorSceneDiffAction             ObjC    UIKitCore
+       1         32      32.0   _UIKeyCommandPrioritySet                          ObjC    UIKitCore
+       1         32      32.0   _UILabelVisualStyle_iOS                           ObjC    UIKitCore
+       1         32      32.0   _UINavigationControllerDefaultVisualStyleProvider  ObjC    UIKitCore
+       1         32      32.0   _UINavigationControllerVisualStyleFactory         ObjC    UIKitCore
+       1         32      32.0   _UIObjectReferenceCounter                         ObjC    UIKitCore
+       1         32      32.0   _UIOpenURLApplicationBSActionHandler              ObjC    UIKitCore
+       1         32      32.0   _UIPresentationControllerNullVisualStyleProvider  ObjC    UIKitCore
+       1         32      32.0   _UIPresentationControllerVisualStyle              ObjC    UIKitCore
+       1         32      32.0   _UIRenderingEnvironmentAttributes                 ObjC    UIKitCore
+       1         32      32.0   _UISceneApplicationActionsHandler                 ObjC    UIKitCore
+       1         32      32.0   _UISceneEventRegistry                             ObjC    UIKitCore
+       1         32      32.0   _UISceneOpenItemProvidersBSActionsHandler         ObjC    UIKitCore
+       1         32      32.0   _UISceneSnapshotBSActionsHandler                  ObjC    UIKitCore
+       1         32      32.0   _UIScenefbsSceneBasedMetricsCalculator            ObjC    UIKitCore
+       1         32      32.0   _UIScreenFixedCoordinateSpace                     ObjC    UIKitCore
+       1         32      32.0   _UIScrollPocketContainerInteraction               ObjC    UIKitCore
+       1         32      32.0   _UIScrollViewScrollIndicatorVisualStyle_CarPlay   ObjC    UIKitCore
+       1         32      32.0   _UIScrollViewScrollIndicatorVisualStyle_iOS       ObjC    UIKitCore
+       1         32      32.0   _UIScrollViewScrollIndicatorVisualStyle_tvOS      ObjC    UIKitCore
+       1         32      32.0   _UIShareableContentSceneActionHandler             ObjC    UIKitCore
+       1         32      32.0   _UIShareableContentSceneComponent                 ObjC    UIKitCore
+       1         32      32.0   _UISheetPresentationMetrics                       ObjC    UIKitCore
+       1         32      32.0   _UISimpleFenceProvider                            ObjC    UIKitCore
+       1         32      32.0   _UIStatisticsIntegrator                           ObjC    UIKitCore
+       1         32      32.0   _UISwiftTraits.UnfairLock                         Swift   UIKitCore
+       1         32      32.0   _UISystemReferenceAngleMultiplexer                ObjC    UIKitCore
+       1         32      32.0   _UIViewWindowRotationNotificationObserver         ObjC    UIKitCore
+       1         32      32.0   _UIWeakReference                                  ObjC    UIKitCore
+       1         32      32.0   _UIWindowHostingSceneSafeAreaInsetsSettingsDiffAction  ObjC    UIKitCore
+       1         32      32.0   _UIWindowHostingSceneSystemReferenceAngleDiffAction  ObjC    UIKitCore
+       1         32      32.0   _UIWindowSceneDeviceOrientationSettingsDiffAction  ObjC    UIKitCore
+       1         32      32.0   _UIWindowSceneDisplaySettingsDiffAction           ObjC    UIKitCore
+       1         32      32.0   _UIWindowSceneFBSSceneTransitionContextDrivenLifecycleSettingsDiffAction  ObjC    UIKitCore
+       1         32      32.0   _UIWindowSceneGeometrySettingsDiffAction          ObjC    UIKitCore
+       1         32      32.0   _UIWindowSceneLiveResizeDiffAction                ObjC    UIKitCore
+       1         32      32.0   _UIWindowSceneOcclusionSettingsDiffAction         ObjC    UIKitCore
+       1         32      32.0   _UIWindowSceneStatusBarSettingsDiffAction         ObjC    UIKitCore
+       1         32      32.0   _UIWindowSceneUserInterfaceStyleSettingsDiffAction  ObjC    UIKitCore
+       1         32      32.0   _UIWindowSceneWindowingModeDiffAction             ObjC    UIKitCore
+       1         32      32.0   _XCTTestIdentifierPlaceholder                     ObjC    XCTestCore
+       1         32      32.0   _XCTTestIdentifierSet_Placeholder                 ObjC    XCTestCore
+       1         32      32.0   calloc in getSectionBounds()::$_0::__invoke(void*)  C++     Testing
+       1         32      32.0   icu::SharedObject                                 C++     libicucore.A.dylib
+       1         32      32.0   malloc in BKCreateMIGServerSourceWithContext      C       BackBoardServices
+       1         32      32.0   malloc in CFCharacterSetInvert.cold.1             C       CoreFoundation
+       1         32      32.0   malloc in CGFontCacheCreate                       C       CoreGraphics
+       1         32      32.0   malloc in GetIdentifierCString                    C       GraphicsServices
+       1         32      32.0   malloc in __swift_allocate_boxed_opaque_existential_0Tm  C       libswiftCore.dylib
+       1         32      32.0   malloc in _os_feature_search_paths_once           C       libsystem_featureflags.dylib
+       1         32      32.0   malloc in _os_trace_init_slow                     C       libsystem_trace.dylib
+       1         32      32.0   malloc in icu::RuleBasedBreakIterator::setCategoryOverrides(icu::Locale)  C++     libicucore.A.dylib
+       1         32      32.0   malloc in icu::ZoneMeta::createMetazoneMappings(icu::UnicodeString const&)  C++     libicucore.A.dylib
+       1         32      32.0   malloc in icu::ZoneMeta::getMetazoneMappings(icu::UnicodeString const&)  C++     libicucore.A.dylib
+       1         32      32.0   malloc in invocation function for block in getPropertyTable()  C       CoreServices
+       1         32      32.0   malloc in uprv_getDefaultLocaleID                 C       libicucore.A.dylib
+       1         32      32.0   non-object from libMobileGestalt.dylib            C       libMobileGestalt.dylib
+       1         16      16.0   _UISwiftTraits.UnfairLock._lock (malloc)                  UIKitCore
+       1         16      16.0   calloc in -[NSThread _nq:]                        C       Foundation
+       1         16      16.0   calloc in getIsCurrentThreadInLSContextInitReference()  C       CoreServices
+       1         16      16.0   malloc in TCGFontCache::GetCache()                C++     CoreText
+       1         16      16.0   malloc in TDescriptorSource::GetCache()::'lambda'(void*)::__invoke(void*)  C++     CoreText
+       1         16      16.0   malloc in __si_module_cache_byname_block_invoke   C       libsystem_info.dylib
+       1         16      16.0   malloc in __si_module_static_file_block_invoke    C       libsystem_info.dylib
+       1         16      16.0   malloc in __si_module_static_mdns_block_invoke    C       libsystem_info.dylib
+       1         16      16.0   malloc in __si_module_static_search_block_invoke  C       libsystem_info.dylib
+       1         16      16.0   malloc in look_up_class                           C       libobjc.A.dylib
+       1         16      16.0   malloc in mmap_storage_daemon()                   C       CoreSymbolication
+       1         16      16.0   malloc in std::vector<CA::WindowServer::Display::Mode>::__vallocate[abi:nn200100](unsigned long)  C++     QuartzCore
+

@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+
+<trace-toc>
+    <run number="1">
+        <info>
+            <target>
+                <device uuid="7A2652BF-7906-405B-8874-BDCBE0DAEEE8" model="Simulated iPhone 17 Pro" name="iPhone 17 Pro" os-version="26.2 (23C54)" platform="iOS Simulator"/>
+                <host-device uuid="2F321EEA-AFDA-5365-837D-B42E4C830F23" model="Virtual Machine" name="chi22-dq225-c71bdf46-9a3f-4dad-94c9-32716da81ad9-FED70FAB08C8" os-version="15.8.2 (24H232)" platform="macOS"/>
+                <process type="attached" return-exit-status="0" name="TaskRunner" pid="5856" termination-reason="exit(0)"/>
+            </target>
+            <summary>
+                <start-date>2026-12-09T12:59:19.509Z</start-date>
+                <end-date>2026-12-09T12:59:51.426Z</end-date>
+                <duration>31.916709</duration>
+                <end-reason>User pressed Stop</end-reason>
+                <instruments-version>16.0 (16F6)</instruments-version>
+                <template-name>Time Profiler</template-name>
+                <recording-mode>Deferred</recording-mode>
+                <time-limit>10 minutes</time-limit>
+                <intruments-recording-settings>
+                    <instrument name="Hangs">
+                        <array>
+                            <dictionary>
+                                <key name="Reporting Threshold">Include Microhangs (&gt;250ms)</key>
+                            </dictionary>
+                        </array>
+                    </instrument>
+                </intruments-recording-settings>
+            </summary>
+        </info>
+        <processes>
+            <process name="kernel.release.vmapple" pid="0" path="/System/Library/Kernels/kernel.release.vmapple"/>
+            <process name="TaskRunner" pid="5856" path="/Users/runner/Library/Developer/CoreSimulator/Devices/7A2652BF-7906-405B-8874-BDCBE0DAEEE8/data/Containers/Bundle/Application/34E526E2-BE39-428B-A722-66E9897D448F/TaskRunner.app"/>
+        </processes>
+        <data>
+            <table schema="os-log-arg" category="PointsOfInterest"/>
+            <table target-pid="SINGLE" schema="potential-hangs" hangs-threshold="250"/>
+            <table target-pid="SINGLE" schema="region-of-interest" exclude-os-logs="0"/>
+            <table callstack="user" target="SINGLE" schema="time-sample" sample-rate-micro-seconds="1000" all-thread-states="NO"/>
+            <table codes="&quot;0x2b,0xd8&quot;" schema="kdebug" target="SINGLE"/>
+            <table codes="&quot;0x1f,0x7&quot;" schema="kdebug" target="SINGLE"/>
+            <table codes="&quot;0x31,0xca&quot;" schema="kdebug" target="SINGLE"/>
+            <table codes="&quot;0x21,0xa&quot;" schema="kdebug" callstack="user" target="SINGLE"/>
+            <table codes="&quot;33,0x11&quot;" schema="kdebug" target="SINGLE"/>
+            <table schema="runloop-events" target-pid="SINGLE"/>
+            <table exclude-os-logs="0" schema="roi-metadata" target-pid="SINGLE"/>
+            <table schema="life-cycle-period" target-pid="SINGLE"/>
+            <table codes="&quot;0x2b,0x65&quot;" schema="kdebug"/>
+            <table codes="&quot;46,2&quot;" schema="kdebug" callstack="user" target="SINGLE"/>
+            <table codes="&quot;0x1,0xa&quot;" schema="kdebug" callstack="user" target="SINGLE"/>
+            <table codes="&quot;0x2b,0x87&quot;" schema="kdebug" target="SINGLE"/>
+            <table subsystem="&quot;com.apple.ConditionInducer.LowSeverity&quot;" schema="os-signpost" category="InduceCondition"/>
+            <table category="PointsOfInterest" schema="os-signpost" dynamic-tracing-enabled-subsystems="&quot;com.apple.neappprivacy&quot;"/>
+            <table schema="process-info"/>
+            <table enable-priority-inversion-detection="0" target-pid="SINGLE" message-type="Fault" schema="os-log" category="&quot;Hang Risk&quot; &quot;Severe Hang Risk&quot; CFNetwork Contacts CoreML" subsystem="&quot;com.apple.runtime-issues&quot;"/>
+            <table schema="os-log" category="PointsOfInterest"/>
+            <table schema="gcd-perf-event" target-pid="SINGLE"/>
+            <table schema="thread-info"/>
+            <table target-pid="SINGLE" schema="global-poi-layout" exclude-os-logs="0"/>
+            <table schema="os-signpost-arg" category="PointsOfInterest"/>
+            <table target-pid="SINGLE" schema="hang-risks" detect-priority-inversions="0"/>
+            <table schema="global-roi-layout" target-pid="SINGLE"/>
+            <table codes="&quot;33,0x11&quot;" schema="kdebug-strings" target="SINGLE"/>
+            <table target-pid="SINGLE" context-switch-sampling="0" high-frequency-sampling="0" schema="time-profile" needs-kernel-callstack="0" record-waiting-threads="0"/>
+            <table schema="device-thermal-state-intervals"/>
+            <table schema="tick" frequency="1"/>
+            <table schema="kdebug-signpost" target-pid="SINGLE"/>
+        </data>
+        <tracks/>
+    </run>
+</trace-toc>

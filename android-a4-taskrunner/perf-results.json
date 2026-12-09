@@ -1,0 +1,232 @@
+{
+  "package": "com.example.taskrunner",
+  "device": "unknown Android SDK built for x86_64 API 29",
+  "runMs": 46976,
+  "tests": [
+    {
+      "test": "TaskRunnerUiTest.allModes_behaveAsExpected",
+      "passed": true,
+      "ms": 33459
+    },
+    {
+      "test": "PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall",
+      "passed": true,
+      "ms": 373
+    }
+  ],
+  "leakChecks": [
+    {
+      "test": "TaskRunnerUiTest.allModes_behaveAsExpected",
+      "result": "no leaks",
+      "checkMs": 308
+    },
+    {
+      "test": "PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall",
+      "result": "LEAKS",
+      "heapDumpMs": 3788,
+      "checkMs": 12302
+    }
+  ],
+  "leaks": [
+    {
+      "test": "PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall",
+      "kind": "application",
+      "description": "PerfToolSelfCheckTest.keepAlive",
+      "signature": "784058e953e81671ed08532b194bc8b852f1f444",
+      "instances": 1,
+      "retainedBytes": 65548,
+      "path": "┬───\n│ GC Root: Thread object\n│\n├─ android.app.Instrumentation$InstrumentationThread instance\n│    Thread name: 'Instr: androidx.test.runner.AndroidJUnitRunner'\n│    ↓ Thread.contextClassLoader\n├─ dalvik.system.PathClassLoader instance\n│    ↓ ClassLoader.runtimeInternalObjects\n├─ java.lang.Object[] array\n│    ↓ Object[1976]\n├─ perf.PerfToolSelfCheckTest class\n│    ↓ static PerfToolSelfCheckTest.keepAlive\n├─ java.util.ArrayList instance\n│    Retaining 65.6 kB in 4 objects\n│    ↓ ArrayList[0]\n╰→ perf.PerfDeliberateLeak instance\n​     Retaining 65.5 kB in 2 objects\n​     key = ce80d774-44f1-45e8-a062-dbcec725fc69\n​     watchDurationMillis = 5471\n​     retainedDurationMillis = 470"
+    }
+  ],
+  "strictMode": [
+    {
+      "policy": "main-thread",
+      "type": "DiskReadViolation",
+      "test": "PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall",
+      "source": "test code: PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall$lambda$0",
+      "message": ""
+    },
+    {
+      "policy": "main-thread",
+      "type": "DiskReadViolation",
+      "test": "PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall",
+      "source": "test code: PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall$lambda$0",
+      "message": ""
+    },
+    {
+      "policy": "main-thread",
+      "type": "DiskReadViolation",
+      "test": "PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall",
+      "source": "test code: PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall$lambda$0",
+      "message": ""
+    },
+    {
+      "policy": "main-thread",
+      "type": "DiskWriteViolation",
+      "test": "PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall",
+      "source": "test code: PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall$lambda$0",
+      "message": ""
+    },
+    {
+      "policy": "main-thread",
+      "type": "DiskReadViolation",
+      "test": "PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall",
+      "source": "test code: PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall$lambda$0",
+      "message": ""
+    },
+    {
+      "policy": "main-thread",
+      "type": "DiskWriteViolation",
+      "test": "PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall",
+      "source": "test code: PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall$lambda$0",
+      "message": ""
+    }
+  ],
+  "mainLooper": {
+    "messages": 776,
+    "busyMs": 13151,
+    "buckets": {
+      "over16ms": 126,
+      "over100ms": 12,
+      "over250ms": 4,
+      "over700ms": 3,
+      "over5s": 0
+    },
+    "longest": [
+      {
+        "ms": 3651,
+        "test": "TaskRunnerUiTest.allModes_behaveAsExpected",
+        "message": "android.app.ActivityThread$H → android.app.Instrumentation$SyncRunnable"
+      },
+      {
+        "ms": 1376,
+        "test": "TaskRunnerUiTest.allModes_behaveAsExpected",
+        "message": "android.app.ActivityThread$H"
+      },
+      {
+        "ms": 816,
+        "test": "TaskRunnerUiTest.allModes_behaveAsExpected",
+        "message": "android.view.Choreographer$FrameHandler → android.view.Choreographer$FrameDisplayEventReceiver"
+      },
+      {
+        "ms": 345,
+        "test": "PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall",
+        "message": "android.app.ActivityThread$H → android.app.Instrumentation$SyncRunnable"
+      },
+      {
+        "ms": 162,
+        "test": "TaskRunnerUiTest.allModes_behaveAsExpected",
+        "message": "android.view.Choreographer$FrameHandler → android.view.Choreographer$FrameDisplayEventReceiver"
+      },
+      {
+        "ms": 156,
+        "test": "TaskRunnerUiTest.allModes_behaveAsExpected",
+        "message": "android.app.ActivityThread$H → android.app.Instrumentation$SyncRunnable"
+      },
+      {
+        "ms": 140,
+        "test": "TaskRunnerUiTest.allModes_behaveAsExpected",
+        "message": "android.app.ActivityThread$H → android.app.Instrumentation$SyncRunnable"
+      },
+      {
+        "ms": 140,
+        "test": "TaskRunnerUiTest.allModes_behaveAsExpected",
+        "message": "android.view.Choreographer$FrameHandler → android.view.Choreographer$FrameDisplayEventReceiver"
+      },
+      {
+        "ms": 127,
+        "test": "TaskRunnerUiTest.allModes_behaveAsExpected",
+        "message": "android.app.ActivityThread$H → android.app.Instrumentation$SyncRunnable"
+      },
+      {
+        "ms": 120,
+        "test": "TaskRunnerUiTest.allModes_behaveAsExpected",
+        "message": "android.view.Choreographer$FrameHandler → android.view.Choreographer$FrameDisplayEventReceiver"
+      },
+      {
+        "ms": 118,
+        "test": "TaskRunnerUiTest.allModes_behaveAsExpected",
+        "message": "android.view.Choreographer$FrameHandler → android.view.Choreographer$FrameDisplayEventReceiver"
+      },
+      {
+        "ms": 111,
+        "test": "TaskRunnerUiTest.allModes_behaveAsExpected",
+        "message": "android.view.Choreographer$FrameHandler → android.view.Choreographer$FrameDisplayEventReceiver"
+      }
+    ],
+    "maxPerTest": {
+      "TaskRunnerUiTest.allModes_behaveAsExpected": 3651,
+      "PerfToolSelfCheckTest.selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall": 345
+    },
+    "espresso": {
+      "messages": 18,
+      "maxMs": 335,
+      "over700ms": 0
+    }
+  },
+  "gfxinfo": {
+    "Total frames rendered": "255",
+    "Janky frames": "184 (72.16%)",
+    "50th percentile": "40ms",
+    "90th percentile": "113ms",
+    "95th percentile": "150ms",
+    "99th percentile": "800ms",
+    "Number Missed Vsync": "45",
+    "Number High input latency": "0",
+    "Number Slow UI thread": "90",
+    "Number Slow bitmap uploads": "16",
+    "Number Slow issue draw commands": "182",
+    "Number Frame deadline missed": "184"
+  },
+  "meminfo": {
+    "totalPssKb": 83852,
+    "javaHeapKb": 33168,
+    "nativeHeapKb": 19680,
+    "graphicsKb": 0,
+    "views": 0,
+    "viewRootImpl": 0,
+    "appContexts": 5,
+    "activities": 0
+  },
+  "threadsAtStart": {
+    "ADB-JDWP Connec": 1,
+    "Binder:#_#": 3,
+    "FinalizerDaemon": 1,
+    "FinalizerWatchd": 1,
+    "HeapTaskDaemon": 1,
+    "Instrumentation": 1,
+    "Jit thread pool": 1,
+    "LeakCanary-Heap": 1,
+    "Profile Saver": 1,
+    "ReferenceQueueD": 1,
+    "Runtime worker": 4,
+    "Signal Catcher": 1,
+    "UiAutomation": 1,
+    "mple.taskrunner": 1,
+    "plumber-android": 1,
+    "roidJUnitRunner": 1
+  },
+  "threadsAtEnd": {
+    "ADB-JDWP Connec": 1,
+    "Binder:#_#": 4,
+    "DefaultDispatch": 8,
+    "FinalizerDaemon": 1,
+    "FinalizerWatchd": 1,
+    "GPU completion": 1,
+    "HWC release": 1,
+    "HeapTaskDaemon": 1,
+    "Instrumentation": 1,
+    "Jit thread pool": 1,
+    "LeakCanary-Heap": 1,
+    "Profile Saver": 1,
+    "ReferenceQueueD": 1,
+    "RenderThread": 1,
+    "Signal Catcher": 1,
+    "UiAutomation": 1,
+    "mple.taskrunner": 1,
+    "perf-strictmode": 1,
+    "plumber-android": 1,
+    "queued-work-loo": 1,
+    "roidJUnitRunner": 1
+  }
+}

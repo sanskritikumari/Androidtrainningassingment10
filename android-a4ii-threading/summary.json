@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "label": "4(ii) \u00b7 Threading",
+    "package": "com.example.threadinglab",
+    "tests": 0,
+    "failed": 0,
+    "self_check": {
+      "leak": false,
+      "strictmode": false,
+      "hang": false
+    },
+    "strict_test_code": 0,
+    "espresso_max_ms": 0,
+    "trace_frames_over_700": "-",
+    "leak_checks": 0,
+    "app_leaks": 0,
+    "library_leaks": 0,
+    "strict_main": 0,
+    "strict_vm": 0,
+    "main_over_250ms": 0,
+    "main_over_700ms": 0,
+    "main_over_5s": 0,
+    "longest_main_ms": 0,
+    "longest_main_test": "",
+    "janky_frames": "-",
+    "frames": "-",
+    "gfx_p90": "-",
+    "pss_mb": 0.0,
+    "activities_left": "-",
+    "threads_start": 0,
+    "threads_end": 0,
+    "trace_frames_over_16": "-",
+    "trace_frames": "-",
+    "peak_parallel": "-",
+    "trace_ok": false
+  },
+  "trace": {}
+}

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.example.taskrunner.TaskRunnerUiTest" tests="2" failures="0" errors="0" skipped="0" time="49.077" timestamp="2026-12-09T13:01:29" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 10" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="allModes_behaveAsExpected" classname="com.example.taskrunner.TaskRunnerUiTest" time="33.4" />
+  <testcase name="selfCheck_deliberateLeak_mainThreadDiskWrite_and300msStall" classname="perf.PerfToolSelfCheckTest" time="0.388" />
+</testsuite>

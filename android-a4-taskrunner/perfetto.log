@@ -1,0 +1,3 @@
+[90mperfetto_cmd.cc:604     [0m [39mConnected to the Perfetto traced service, starting tracing for 1200000 ms[0m
+[90mperfetto_cmd.cc:815     [0m [39mSIGINT/SIGTERM received: disabling tracing.[0m
+[90mperfetto_cmd.cc:674     [0m [39mTrace written into the output file[0m
