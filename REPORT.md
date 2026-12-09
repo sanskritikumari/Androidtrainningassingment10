@@ -11,7 +11,7 @@
 
 | | Android (8 apps) | iOS (4 apps) |
 |---|---|---|
-| **Memory leaks** | **0** app leaks (LeakCanary, after each of 30 tests) | **0** leaked objects (`leaks`); every screen freed (11 deallocation checks) |
+| **Memory leaks** | **0** app leaks (LeakCanary, after each of 30 tests) | **0** leaked objects (`leaks`); every screen freed (9 deallocation checks) |
 | **UI hangs** | 1 deliberate (TaskRunner `SYNC_MAIN`, 3.8 s); the worst unintended frame is 5.9 s (Jetpack Shop components gallery, first composition on a software-rendered emulator) | 2 deliberate (TaskRunner `SYNC_MAIN` 3.6 s, ThreadingLab `heavyMain` 0.35 s); every other step stayed under 100 ms |
 | **Main-thread misuse** | 342 StrictMode disk operations on the main thread, all from two apps: LifecycleDemo's trace logger (332) and ConceptsDemo's `Prefs` (10) | Main Thread Checker: **0** UI calls from background threads |
 | **Concurrency** | Perfetto: up to **4 app threads on 4 CPUs at once**; ThreadingLab and Jetpack Shop keep ≥2 threads busy about 40 % of the time | Thread Sanitizer: **1** race, the deliberate unsynchronised counter in TaskRunner `runRace` |
