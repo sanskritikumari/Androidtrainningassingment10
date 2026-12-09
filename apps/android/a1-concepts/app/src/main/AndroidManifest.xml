@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- CONCEPT: The Manifest declares every component (Activity, Service, Receiver)
+     and every permission the app needs. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Runtime ("dangerous") permission on Android 13+; requested in MainActivity -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:icon="@android:drawable/sym_def_app_icon"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ConceptsDemo">
+
+        <!-- Launcher Activity: the intent-filter makes it appear in the app drawer -->
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.DetailActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.MainActivity" />
+
+        <activity
+            android:name=".ui.SettingsActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.MainActivity" />
+
+        <!-- Started Service: runs work that is independent of any screen -->
+        <service
+            android:name=".service.SyncService"
+            android:exported="false" />
+
+    </application>
+</manifest>

@@ -1,0 +1,12 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+captures/
+.cxx/
+.DS_Store
+*.xcodeproj
+.build/
+*.trace
+*.pftrace

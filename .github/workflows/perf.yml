@@ -1,0 +1,141 @@
+name: Performance tools on every sample app
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  android:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { app: a1-concepts,    label: "1 · Android concepts", pkg: com.example.conceptsdemo,          variant: Debug }
+          - { app: a2-taskflow,    label: "2 · TaskFlow 2.0",     pkg: com.example.taskflow,              variant: Debug }
+          - { app: a3-lifecycle,   label: "3 · Lifecycle",        pkg: com.example.lifecycledemo,         variant: Debug }
+          - { app: a4-taskrunner,  label: "4 · Sync vs async",    pkg: com.example.taskrunner,            variant: Debug }
+          - { app: a4ii-threading, label: "4(ii) · Threading",    pkg: com.example.threadinglab,          variant: Debug }
+          - { app: a5-network,     label: "5 · Network layer",    pkg: com.example.networklayer,          variant: Debug }
+          - { app: a7-shop,        label: "7 · Jetpack Shop",     pkg: com.example.jetpackshop,           variant: Debug }
+          - { app: a8-config,      label: "8 · ConfigLab",        pkg: com.example.configlab.free.debug,  variant: FreeDebug }
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: apps/android/${{ matrix.app }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Build app + tests with the perf probes attached (init script)
+        run: ./gradlew assemble${{ matrix.variant }} assemble${{ matrix.variant }}AndroidTest --init-script ../../../perf/android/perf.init.gradle --stacktrace
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Run the app's own UI tests under LeakCanary, StrictMode, Looper monitor and Perfetto
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 29
+          arch: x86_64
+          target: default
+          profile: pixel_6
+          cores: 4
+          ram-size: 3072M
+          disable-animations: true
+          working-directory: apps/android/${{ matrix.app }}
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: ../../../perf/android/run_with_perfetto.sh connected${{ matrix.variant }}AndroidTest "$GITHUB_WORKSPACE/out/android-${{ matrix.app }}"
+
+      - name: Analyse
+        if: always()
+        run: |
+          OUT="$GITHUB_WORKSPACE/out/android-${{ matrix.app }}"
+          mkdir -p "$OUT"
+          find app/build/outputs -path '*additional_output*' -name 'perf-results.json' -exec cp {} "$OUT/" \; || true
+          find app/build/outputs/androidTest-results -name 'TEST-*.xml' -print0 | while IFS= read -r -d '' x; do cp "$x" "$OUT/$(basename "$x" | tr ' ' '_')"; done
+          pip install --quiet perfetto
+          python3 "$GITHUB_WORKSPACE/perf/android/analyze_android.py" "${{ matrix.label }}" "${{ matrix.pkg }}" "$OUT" | tee -a "$GITHUB_STEP_SUMMARY"
+          ls -la "$OUT"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: android-${{ matrix.app }}
+          path: out/
+
+  ios:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { app: a3-lifecycle,   label: "3 · Lifecycle (iOS)",     scheme: LifecycleDemo, unit: LifecycleDemoTests, ui: LifecycleDemoUITests, bundle: com.example.LifecycleDemo }
+          - { app: a4-taskrunner,  label: "4 · Sync vs async (iOS)", scheme: TaskRunner,    unit: TaskRunnerTests,    ui: TaskRunnerUITests,    bundle: com.example.TaskRunner }
+          - { app: a4ii-threading, label: "4(ii) · Threading (iOS)", scheme: ThreadingLab,  unit: ThreadingLabTests,  ui: ThreadingLabUITests,  bundle: com.example.ThreadingLab }
+          - { app: a5-network,     label: "5 · Network layer (iOS)", scheme: NetworkLayer,  unit: NetworkLayerTests,  ui: NetworkLayerUITests,  bundle: com.example.NetworkLayer }
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools + simulator
+        run: |
+          brew install xcodegen
+          xcodebuild -version
+          UDID=$(xcrun simctl list devices available -j | python3 -c "
+          import json, sys
+          devs = json.load(sys.stdin)['devices']
+          for runtime in sorted(devs, reverse=True):
+              if 'iOS' in runtime:
+                  for d in devs[runtime]:
+                      if d['name'].startswith('iPhone'):
+                          print(d['udid']); sys.exit(0)
+          ")
+          echo "SIM_UDID=$UDID" >> "$GITHUB_ENV"
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+
+      - name: Probes, leaks/heap/vmmap, Instruments Time Profiler, Thread Sanitizer
+        run: perf/ios/run_ios_perf.sh "apps/ios/${{ matrix.app }}" ${{ matrix.scheme }} ${{ matrix.unit }} ${{ matrix.ui }} ${{ matrix.bundle }} "$GITHUB_WORKSPACE/out/ios-${{ matrix.app }}"
+
+      - name: Analyse
+        if: always()
+        run: python3 perf/ios/analyze_ios.py "${{ matrix.label }}" "$GITHUB_WORKSPACE/out/ios-${{ matrix.app }}" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ios-${{ matrix.app }}
+          path: out/
+
+  summary:
+    needs: [android, ios]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: dl
+      - name: Merge and publish to the results branch
+        run: |
+          mkdir -p out
+          for d in dl/*; do cp -r "$d"/* out/ 2>/dev/null || true; done
+          find out -name 'trace.pftrace' -size +40M -delete        # keep the branch small; smaller traces stay
+          python3 perf/summarize.py out out/SUMMARY.md
+          cat out/SUMMARY.md >> "$GITHUB_STEP_SUMMARY"
+          cd out
+          git init -q -b results
+          git add -A
+          git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -qm "Performance results from ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" results

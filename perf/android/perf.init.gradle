@@ -1,0 +1,23 @@
+// Gradle INIT script: attaches the performance probes to an app WITHOUT editing the app.
+//   ./gradlew connectedDebugAndroidTest --init-script <repo>/perf/android/perf.init.gradle
+// - adds perf/android/src (PerfRunListener) to the app's androidTest sources
+// - registers it as an instrumentation RunListener for every test run
+// - adds LeakCanary to the debug app (object watching) and its instrumentation library to the tests
+def perfSrc = new File(initscript.sourceFile.parentFile, "src").absolutePath
+
+allprojects {
+    plugins.withId("com.android.application") {
+        android {
+            sourceSets { androidTest { java.srcDir(perfSrc) } }
+            defaultConfig { testInstrumentationRunnerArgument("listener", "perf.PerfRunListener") }
+        }
+        dependencies {
+            debugImplementation "com.squareup.leakcanary:leakcanary-android:2.14"
+            androidTestImplementation "com.squareup.leakcanary:leakcanary-android-instrumentation:2.14"
+            androidTestImplementation "androidx.test:runner:1.6.1"
+            androidTestImplementation "androidx.test.services:storage:1.5.0"
+            androidTestImplementation "junit:junit:4.13.2"
+        }
+        println "perf.init.gradle: probes attached to ${project.path}"
+    }
+}
